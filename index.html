@@ -242,7 +242,7 @@ header{height:calc(80px + env(safe-area-inset-top));padding-top:env(safe-area-in
 /* Page titles centred (About, Contact); body text stays left */
 #view-about .hero-page .wrap-narrow{text-align:center}
 #view-contact .contact-grid h1{grid-column:1/-1;justify-self:center}
-#view-contact .contact-grid{row-gap:30px}
+#view-contact .contact-grid{row-gap:0}
 
 /* ===== Panels like x.ai — flat dark fill, no border ===== */
 .acc,.offices-panel{background:#1B1B1B}
@@ -413,6 +413,10 @@ body[data-route="privacy"] .fcopy,body[data-route="disclaimer"] .fcopy{color:#DE
 .acc{border-radius:16px}.desk-box-form{border-radius:16px}.desk-input{border-radius:10px}.desk-tabs{border-radius:14px}.desk-tab{border-radius:10px}
 
 
+
+.contact-lines .lead{margin:0;padding:20px 0}
+.contact-lines .lead:first-child{padding-top:0}
+.contact-lines .lead + .lead{border-top:1px solid rgba(255,255,255,.15)}
 </style>
 </head>
 <body data-route="home">
@@ -473,7 +477,11 @@ body[data-route="privacy"] .fcopy,body[data-route="disclaimer"] .fcopy{color:#DE
     <div class="wrap-narrow contact-grid">
       <h1>Contact</h1>
       <div>
+        <div class="contact-lines">
         <p class="lead">For general inquiries, please contact us at <a href="mailto:info@canyongm.com">info@canyongm.com</a>.</p>
+        <p class="lead">For press and media inquiries, please contact us at <a href="mailto:media@canyongm.com">media@canyongm.com</a>.</p>
+        <p class="lead">For Compute Desk inquiries, please contact us at <a href="mailto:desk@canyongm.com">desk@canyongm.com</a>.</p>
+        </div>
       </div>
     </div>
   </section>
