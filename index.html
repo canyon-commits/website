@@ -539,8 +539,8 @@ body[data-route="privacy"] .text-col,body[data-route="disclaimer"] .text-col{max
 @media(prefers-reduced-motion:reduce){.hero-sub{opacity:1}}
 .hero-btn{margin-top:42px}
 
-.hero-sub{transition:opacity 1.1s ease}
-.hero-btn{transition:opacity 1.1s ease,filter .25s ease}
+.hero-sub{transition:opacity .6s ease}
+.hero-btn{transition:opacity .6s ease,filter .25s ease}
 </style>
 </head>
 <body data-route="home">
@@ -808,7 +808,7 @@ show(routeFromLocation());
     h.classList.add('go');
     var btn=document.querySelector('.hero-btn');
     var sub=document.querySelector('.hero-sub');
-    if(btn){var total=Math.round(((lines.length-1)*200+1700)*0.5);
+    if(btn){var total=Math.round((lines.length-1)*200+500);
       if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)total=0;
       setTimeout(function(){if(sub)sub.classList.add('show');btn.classList.add('show');},total);}
   }
