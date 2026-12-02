@@ -531,6 +531,13 @@ body[data-route="privacy"] .text-col,body[data-route="disclaimer"] .text-col{max
 #view-disclaimer{min-height:112lvh}
 }
 @font-face{font-family:"Inter";src:url("/inter.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+.hero-home{padding-top:29vh}
+.hero-sub{position:relative;z-index:2;margin:24px 0 0;max-width:640px;font-size:20px;line-height:1.45;font-weight:400;color:#a6a6a6;opacity:0;transition:opacity .35s ease}
+.hero-sub.show{opacity:1}
+@media(min-width:901px){.hero-sub{font-size:23px}}
+@media(prefers-reduced-motion:reduce){.hero-sub{opacity:1}}
+.hero-btn{margin-top:42px}
 </style>
 </head>
 <body data-route="home">
@@ -552,7 +559,7 @@ body[data-route="privacy"] .text-col,body[data-route="disclaimer"] .text-col{max
 <!-- ================= HOME — TB hero: black, arches, brand eyebrow ================= -->
 <main class="view" id="view-home">
   <div class="hero-home">
-    <h1 class="hero-quote" aria-label="Global technology investor across buyouts, growth equity, and venture"><span class="qw"><span class="qi" style="--d:0s">Global</span></span> <span class="qw"><span class="qi" style="--d:.09s">technology</span></span> <span class="qw"><span class="qi" style="--d:.18s">investor</span></span> <span class="qw g"><span class="qi" style="--d:.27s">across</span></span> <span class="qw g"><span class="qi" style="--d:.36s">buyouts,</span></span> <span class="qw g"><span class="qi" style="--d:.45s">growth</span></span> <span class="qw g"><span class="qi" style="--d:.54s">equity,</span></span> <span class="qw g"><span class="qi" style="--d:.63s">and</span></span> <span class="qw g"><span class="qi" style="--d:.72s">venture</span></span></h1>
+    <h1 class="hero-quote" aria-label="Global technology investor"><span class="qw"><span class="qi" style="--d:0s">Global</span></span> <span class="qw"><span class="qi" style="--d:.09s">technology</span></span> <span class="qw"><span class="qi" style="--d:.18s">investor</span></span></h1><p class="hero-sub">Across buyouts, growth equity, and venture</p>
     <a class="hero-btn" href="/about" data-route="about">Learn More</a>
   </div>
 </main>
@@ -797,9 +804,10 @@ show(routeFromLocation());
     });
     h.classList.add('go');
     var btn=document.querySelector('.hero-btn');
+    var sub=document.querySelector('.hero-sub');
     if(btn){var total=Math.round(((lines.length-1)*200+1700)*0.5);
       if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)total=0;
-      setTimeout(function(){btn.classList.add('show');},total);}
+      setTimeout(function(){if(sub)sub.classList.add('show');btn.classList.add('show');},total);}
   }
   if(document.fonts&&document.fonts.ready){document.fonts.ready.then(function(){setTimeout(go,30);});}
   window.addEventListener('load',function(){setTimeout(go,60);});
