@@ -439,11 +439,11 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
         <button type="button" class="desk-tab" data-side="Sell">Sell</button>
       </div>
       <input class="desk-input" id="deskNote" type="text" placeholder="e.g. 512 H100s for 12 months" autocomplete="off">
-      <input class="desk-input" id="deskEmail" type="email" placeholder="Your email" autocomplete="email">
+      <input class="desk-input" id="deskEmail" type="email" placeholder="Company email" autocomplete="email">
       <input type="checkbox" name="botcheck" id="deskBot" style="display:none">
       <button type="button" class="desk-go" id="deskGo">Request Quote</button>
       <p class="desk-err" id="deskErr">Something went wrong. Please contact the desk directly below.</p>
-      <div class="desk-done" id="deskDone"><p>Received. We will come back with a firm quote.</p></div>
+      <div class="desk-done" id="deskDone"><p>Received. We will respond with a firm quote.</p></div>
     </div>
   </div></section>
 
@@ -640,7 +640,7 @@ show(routeFromLocation());
     if(document.getElementById('deskBot').checked)return;
     var note=document.getElementById('deskNote').value.trim();
     var email=document.getElementById('deskEmail').value.trim();
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){fail('Please add your email so the desk can reply.');return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){fail('Please add your company email so the desk can reply.');return;}
     goBtn.disabled=true;goBtn.textContent='Sending\u2026';errEl.style.display='none';
     fetch('/api/inquiry',{
       method:'POST',
