@@ -541,6 +541,18 @@ body[data-route="privacy"] .text-col,body[data-route="disclaimer"] .text-col{max
 
 .hero-sub{transition:opacity .6s ease}
 .hero-btn{transition:opacity .6s ease,filter .25s ease}
+
+.page-eye{font-size:14px;font-weight:500;color:#a6a6a6;margin:0 0 18px;text-align:left}
+#view-about .hero-page h1,#view-compute .hero-page h1{text-align:left}
+#view-contact .contact-grid h1{text-align:left}
+#view-about .hero-page h1,#view-compute .hero-page h1{display:block}
+#view-about .hero-page h1,#view-compute .hero-page h1,#view-contact .contact-grid h1{font-size:38px}
+@media(min-width:901px){
+#view-about .hero-page .wrap-narrow,#view-compute .hero-page .wrap-narrow{max-width:760px;margin-left:auto;margin-right:auto;padding-left:0;padding-right:0}
+#view-contact .contact-grid{max-width:980px}
+#view-contact .contact-grid h1{display:block;text-align:left;justify-self:start}
+#view-about .hero-page h1,#view-compute .hero-page h1,#view-contact .contact-grid h1{font-size:48px}
+}
 </style>
 </head>
 <body data-route="home">
@@ -570,7 +582,7 @@ body[data-route="privacy"] .text-col,body[data-route="disclaimer"] .text-col{max
 <!-- ================= ABOUT — TB: ghost-title hero, left intro, grey dropdown panels ================= -->
 <main class="view subpage" id="view-about">
   <div class="hero-page">
-    <div class="wrap-narrow"><h1>About</h1></div>
+    <div class="wrap-narrow"><p class="page-eye">About</p><h1>A global technology investor</h1></div>
   </div>
 
   <section class="intro"><div class="wrap-narrow">
@@ -599,7 +611,7 @@ body[data-route="privacy"] .text-col,body[data-route="disclaimer"] .text-col{max
 <main class="view subpage" id="view-contact">
   <section class="contact-sec">
     <div class="wrap-narrow contact-grid">
-      <h1>Contact</h1>
+      <p class="page-eye">Contact</p><h1>Get in touch</h1>
       <div>
         <div class="contact-lines">
         <p class="lead"><span class="ct">General</span><span class="cs">For general inquiries.</span><a class="ce" href="mailto:info@canyongm.com">info@canyongm.com</a></p>
@@ -615,11 +627,11 @@ body[data-route="privacy"] .text-col,body[data-route="disclaimer"] .text-col{max
 <!-- ================= COMPUTE ===================== -->
 <main class="view subpage" id="view-compute">
   <div class="hero-page">
-    <div class="wrap-narrow"><h1>Compute</h1></div>
+    <div class="wrap-narrow"><p class="page-eye">Compute</p><h1>Dedicated GPU capacity at fixed rates</h1></div>
   </div>
 
   <section class="intro compute-hero"><div class="wrap-narrow">
-    <div class="compute-lockup"><img src="/canyon-global-oneline.svg" alt="Canyon Global"><span class="lock-div"></span><span class="lock-word">Compute</span></div><p class="lead-left">Canyon brokers dedicated GPU capacity at fixed rates, between institutional buyers and sellers.</p>
+    <p class="lead-left">Canyon brokers dedicated GPU capacity at fixed rates, between institutional buyers and sellers.</p>
     <div class="desk-box-form" id="deskBox">
       <div class="desk-tabs">
         <button type="button" class="desk-tab active" data-side="Buy">Buy</button>
