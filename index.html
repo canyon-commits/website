@@ -477,15 +477,14 @@ footer>.fline{margin-left:max(58px,calc((100vw - 1280px)/2 + 58px));margin-right
 .panels .acc-head{padding-left:0;padding-right:0}
 .panels .acc-body p{padding-left:0;padding-right:0}
 .panels .acc{position:relative}
-.panels .acc::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:rgba(255,255,255,.1)}
+.panels .acc + .acc::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:rgba(255,255,255,.1)}
 .panels .acc + .acc::before{left:0;right:0}
 @media(min-width:901px){.panels .acc + .acc::before{left:0;right:0}}
 
 .desk-go{border-radius:16px}
 
-.panels .acc:last-child::after{content:"";position:absolute;bottom:0;left:0;right:0;height:1px;background:rgba(255,255,255,.1)}
 
-#mmenu .link-row:first-child{border-top:1px solid rgba(255,255,255,.1)}
+#mmenu .link-row:last-child{border-bottom:0}
 </style>
 </head>
 <body data-route="home">
