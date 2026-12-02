@@ -503,6 +503,12 @@ body[data-route="about"] #mmenu a[data-route="about"] span,body[data-route="comp
 .desk-direct a{text-decoration:none}
 
 .contact-grid .lead a.ce{text-decoration:none}
+
+.compute-lockup{display:flex;align-items:center;gap:11px;line-height:1;margin-bottom:20px;max-width:640px;margin-left:auto;margin-right:auto;width:100%}
+.compute-lockup img{height:13px;width:auto}
+.lock-div{width:1px;height:16px;background:rgba(255,255,255,.35)}
+.lock-word{font-size:15px;font-weight:400;color:#a6a6a6;-webkit-text-fill-color:#a6a6a6}
+.text-col a{text-decoration:none}
 </style>
 </head>
 <body data-route="home">
@@ -581,7 +587,7 @@ body[data-route="about"] #mmenu a[data-route="about"] span,body[data-route="comp
   </div>
 
   <section class="intro compute-hero"><div class="wrap-narrow">
-    <p class="lead-left">Canyon brokers dedicated GPU capacity at fixed rates, between institutional buyers and sellers.</p>
+    <div class="compute-lockup"><img src="/canyon-global-oneline.svg" alt="Canyon Global"><span class="lock-div"></span><span class="lock-word">Compute</span></div><p class="lead-left">Canyon brokers dedicated GPU capacity at fixed rates, between institutional buyers and sellers.</p>
     <div class="desk-box-form" id="deskBox">
       <div class="desk-tabs">
         <button type="button" class="desk-tab active" data-side="Buy">Buy</button>
