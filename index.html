@@ -417,6 +417,11 @@ body[data-route="privacy"] .fcopy,body[data-route="disclaimer"] .fcopy{color:#DE
 .contact-lines .lead{margin:0;padding:20px 0}
 .contact-lines .lead:first-child{padding-top:0}
 .contact-lines .lead + .lead{border-top:1px solid rgba(255,255,255,.15)}
+
+#view-about .hero-page h1,.contact-grid h1,#view-compute .hero-page h1,body[data-route="privacy"] .hero-page h1,body[data-route="disclaimer"] .hero-page h1,.acc-head h2,.desk-h,.alumni-label,#mmenu .link-row a span{background:none;-webkit-text-fill-color:#fff;color:#fff}
+.hero-btn,.desk-btn,.desk-tab.active,.desk-go{background:#fff}
+
+.hero-quote,.hero-page h1,.contact-grid h1,.acc-head h2,.desk-h,.alumni-label,#mmenu .link-row a,.hero-btn,.desk-btn,.desk-go{text-transform:none;letter-spacing:0}
 </style>
 </head>
 <body data-route="home">
@@ -672,7 +677,7 @@ show(routeFromLocation());
       var left=Math.min.apply(null,L.items.map(function(w){return w.offsetLeft;}));
       var right=Math.max.apply(null,L.items.map(function(w){return w.offsetLeft+w.offsetWidth;}));
       var width=Math.max(right-left,1);
-      var grad=li%2===0?'linear-gradient(90deg,#DEDEDE 0%,#868686 100%)':'linear-gradient(90deg,#5F5F5F 0%,#FCFCFC 100%)';
+      var grad='linear-gradient(90deg,#FFFFFF 0%,#FFFFFF 100%)';
       L.items.forEach(function(w){
         var qi=w.querySelector('.qi');
         qi.style.backgroundImage=grad;
