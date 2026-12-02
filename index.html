@@ -35,7 +35,7 @@
   --ink:#EDEDED; --grey:#9A9A9A; --dark-card:#141414;
 }
 html{scroll-behavior:smooth;background:#000}
-body{background:#000;background-attachment:fixed;color:#fff;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:15.5px;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{background:#000;background-attachment:fixed;color:#fff;font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:15.5px;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none;transition:color .25s ease,opacity .25s ease}
 h1,h2,h3{font-weight:300}
 ::selection{background:#fff;color:#000}
@@ -49,7 +49,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:9999;height:80px;display:flex
 body.scrolled header{transform:translateY(-80px)}
 body.menu-open header{transform:none!important}
 .hbar{width:100%;max-width:1576px;margin:0 auto;padding:0 4.5vw;display:flex;align-items:center;justify-content:space-between}
-.logo{font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:27px;letter-spacing:0.002em;text-transform:uppercase;line-height:1;white-space:nowrap;color:#fff}
+.logo{font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:27px;letter-spacing:0.002em;text-transform:uppercase;line-height:1;white-space:nowrap;color:#fff}
 #burger{display:block;background:none;border:none;cursor:pointer;width:44px;height:44px;position:relative;z-index:10001;touch-action:manipulation;-webkit-tap-highlight-color:transparent;padding:0}
 #burger i{position:absolute;left:4px;width:36px;height:1.5px;background:#fff;transition:.3s}
 #burger i:nth-child(1){top:17px}#burger i:nth-child(2){top:26px}
@@ -65,7 +65,7 @@ body.menu-open header{transform:none!important}
 #mmenu.open .link-row{opacity:1;transform:none}
 #mmenu.open .link-row:nth-child(1){transition-delay:.16s}
 #mmenu.open .link-row:nth-child(2){transition-delay:.24s}
-#mmenu .link-row a{display:block;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:20px;line-height:1.25;padding:26px 2px;color:#fff;text-transform:uppercase;letter-spacing:.14em;transition:opacity .25s ease}
+#mmenu .link-row a{display:block;font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:20px;line-height:1.25;padding:26px 2px;color:#fff;text-transform:uppercase;letter-spacing:.14em;transition:opacity .25s ease}
 #mmenu .link-row a:hover{opacity:.55}
 
 body.menu-open header{background:transparent;transform:none}
@@ -80,7 +80,7 @@ body.menu-open #burger i{background:#fff}
 
 /* ===== Home hero — TB: black 100vh, dark arch shapes, centred brand eyebrow ===== */
 .hero-home{min-height:100vh;min-height:100lvh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
-.hero-quote{position:relative;z-index:2;max-width:1240px;padding:0 26px;font-size:clamp(29px,5.1vw,72px);font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300;text-transform:uppercase;letter-spacing:.04em;line-height:1.18;color:#fff}
+.hero-quote{position:relative;z-index:2;max-width:1240px;padding:0 26px;font-size:clamp(29px,5.1vw,72px);font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300;text-transform:uppercase;letter-spacing:.04em;line-height:1.18;color:#fff}
 .hero-quote .g{color:#9A9A9A}
 .qw{display:inline-block;vertical-align:bottom}
 .qi{display:inline-block;opacity:0;color:transparent;-webkit-background-clip:text;background-clip:text}
@@ -88,7 +88,7 @@ body.menu-open #burger i{background:#fff}
 @keyframes qfade{to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.qi{opacity:1;animation:none}}
 @media(max-width:700px){.hero-quote{letter-spacing:.04em;line-height:1.25}}
-.hero-btn{display:inline-block;margin-top:56px;padding:19px 52px;border-radius:999px;text-transform:uppercase;background:linear-gradient(100deg,#A8A3A1,#BDB8B6 45%,#CCC7C5 75%,#CFCAC8);color:#000;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:16px;letter-spacing:.04em;text-decoration:none;opacity:0;position:relative;z-index:2;transition:opacity .35s ease,filter .25s ease}
+.hero-btn{display:inline-block;margin-top:56px;padding:19px 52px;border-radius:999px;text-transform:uppercase;background:linear-gradient(100deg,#A8A3A1,#BDB8B6 45%,#CCC7C5 75%,#CFCAC8);color:#000;font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:16px;letter-spacing:.04em;text-decoration:none;opacity:0;position:relative;z-index:2;transition:opacity .35s ease,filter .25s ease}
 .hero-btn.show{opacity:1}
 .hero-btn:hover{filter:brightness(1.07)}
 @media(prefers-reduced-motion:reduce){.hero-btn{opacity:1;animation:none}}
@@ -101,7 +101,7 @@ body.menu-open #burger i{background:#fff}
 
 /* ===== About intro — TB: left column ~640px, body 17px / 1.65 white ===== */
 .intro{padding:0 0 48px}
-.intro p,.acc-body p,.contact-grid .lead,.text-col p,.fcopy{font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif}
+.intro p,.acc-body p,.contact-grid .lead,.text-col p,.fcopy{font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif}
 .intro p{max-width:640px;font-size:15.5px;line-height:1.65;color:var(--ink)}
 
 /* ===== About panels — TB timeline-card: grey gradient, radius 24 top / 55 bottom, black thin caps ===== */
@@ -137,7 +137,7 @@ body.menu-open #burger i{background:#fff}
 /* ===== Privacy / Disclaimer — black, TB text column ===== */
 .text-col{max-width:900px;margin:0 auto;padding:0 4.5vw 90px}
 .text-col>p:last-child{margin-bottom:0}
-.text-col h2{font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;letter-spacing:.02em;color:#fff;margin:40px 0 14px}
+.text-col h2{font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;letter-spacing:.02em;color:#fff;margin:40px 0 14px}
 .text-col h2:first-of-type{margin-top:44px}
 .text-col p{font-size:15.5px;line-height:1.7;color:#D9D9D9;margin-bottom:20px}
 .text-col .eff{color:var(--grey);text-align:left}
@@ -156,11 +156,11 @@ footer{background:linear-gradient(100deg,#A8A3A1 0%,#BDB8B6 45%,#CCC7C5 75%,#CFC
 .flegal{margin-top:34px;font-size:11.5px;line-height:1.55;color:#55534f;max-width:900px}
 @media(max-width:900px){.frow{flex-direction:column;text-align:center;gap:30px}.fmenu ul{justify-content:center}footer{border-radius:0 60px 0 0}.fwrap{padding:64px 6vw 40px}.flegal-row{margin-top:44px;justify-content:center}}
 @media(max-width:700px){header .logo,.frow .logo{font-size:22px}}
-.hero-quote,.hero-page h1,.hero-short h1,.contact-grid h1,.acc-head h2,.eyebrow{font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300}
+.hero-quote,.hero-page h1,.hero-short h1,.contact-grid h1,.acc-head h2,.eyebrow{font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300}
 
 body.past header{background:#000}
 body.past.menu-open header{background:transparent}
-.fmenu a{font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400}
+.fmenu a{font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400}
 body[data-route="privacy"] .hero-page h1,body[data-route="disclaimer"] .hero-page h1{display:inline-block;background:linear-gradient(90deg,#DEDEDE 0%,#868686 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .rule{height:1px;background:rgba(255,255,255,.1);margin-bottom:56px}
 @media(max-width:900px){.hero-short h1{font-size:clamp(29px,5.1vw,72px)}.hero-page h1,.contact-grid h1{font-size:clamp(34px,5.8vw,88px)}.acc-head h2,}
@@ -330,16 +330,16 @@ header .logo img{display:block;height:15px;width:auto}
 .compute-hero p{margin-left:auto;margin-right:auto}
 .compute-hero p.lead-left{text-align:left}
 .desk-cta{margin-top:38px}
-.desk-btn{display:inline-block;padding:19px 52px;border-radius:999px;text-transform:uppercase;background:linear-gradient(100deg,#A8A3A1,#BDB8B6 45%,#CCC7C5 75%,#CFCAC8);color:#000;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:16px;letter-spacing:0;text-decoration:none}
+.desk-btn{display:inline-block;padding:19px 52px;border-radius:999px;text-transform:uppercase;background:linear-gradient(100deg,#A8A3A1,#BDB8B6 45%,#CCC7C5 75%,#CFCAC8);color:#000;font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:16px;letter-spacing:0;text-decoration:none}
 .desk-box-form{max-width:640px;margin:50px auto 0;background:#131313;border:1px solid rgba(255,255,255,.1);padding:28px;text-align:left}
 @media(min-width:901px){.desk-box-form{padding:36px 44px}}
 .desk-tabs{display:flex;background:rgba(255,255,255,.06);padding:4px;gap:4px}
-.desk-tab{flex:1;background:transparent;border:0;color:#DEDEDE;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;font-weight:500;letter-spacing:0;padding:14px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.desk-tab{flex:1;background:transparent;border:0;color:#DEDEDE;font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;font-weight:500;letter-spacing:0;padding:14px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .desk-tab.active{background:linear-gradient(100deg,#A8A3A1,#BDB8B6 45%,#CCC7C5 75%,#CFCAC8);color:#000}
-.desk-input{width:100%;box-sizing:border-box;margin-top:20px;background:#0B0B0B;border:1px solid rgba(255,255,255,.1);color:#fff;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0;padding:16px 18px;outline:none;border-radius:0;-webkit-appearance:none;appearance:none}
+.desk-input{width:100%;box-sizing:border-box;margin-top:20px;background:#0B0B0B;border:1px solid rgba(255,255,255,.1);color:#fff;font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0;padding:16px 18px;outline:none;border-radius:0;-webkit-appearance:none;appearance:none}
 .desk-input::placeholder{color:#868686}
 .desk-input:focus{border-color:rgba(255,255,255,.4)}
-.desk-go{display:block;width:100%;margin-top:20px;padding:19px 0;border:0;border-radius:999px;background:linear-gradient(100deg,#A8A3A1,#BDB8B6 45%,#CCC7C5 75%,#CFCAC8);color:#000;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:16px;letter-spacing:0;text-transform:uppercase;cursor:pointer;text-align:center;-webkit-tap-highlight-color:transparent}
+.desk-go{display:block;width:100%;margin-top:20px;padding:19px 0;border:0;border-radius:999px;background:linear-gradient(100deg,#A8A3A1,#BDB8B6 45%,#CCC7C5 75%,#CFCAC8);color:#000;font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:16px;letter-spacing:0;text-transform:uppercase;cursor:pointer;text-align:center;-webkit-tap-highlight-color:transparent}
 .desk-go[disabled]{opacity:.55;cursor:default}
 .desk-done{display:none;padding:26px 0 10px;text-align:center}
 .desk-done p{color:#fff;font-size:16px;line-height:1.65}
@@ -351,7 +351,7 @@ header .logo img{display:block;height:15px;width:auto}
 .desk-direct a:hover{text-decoration-color:#fff}
 .compute-hero .desk-direct{margin-top:24px}
 .alumni{margin-top:76px}
-.alumni-label{text-align:center;font-size:13px;font-weight:500;letter-spacing:0;text-transform:uppercase;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;background:linear-gradient(90deg,#DEDEDE 0%,#868686 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.alumni-label{text-align:center;font-size:13px;font-weight:500;letter-spacing:0;text-transform:uppercase;font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;background:linear-gradient(90deg,#DEDEDE 0%,#868686 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .logo-marquee{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .logo-track{display:flex;width:max-content;animation:marquee 36s linear infinite}
 .logo-set{display:flex;align-items:center;gap:96px;padding-right:96px}
@@ -362,7 +362,7 @@ header .logo img{display:block;height:15px;width:auto}
 @keyframes marquee{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.logo-track{animation:none}}
 .desk-sec{margin-top:88px}
-.desk-h{font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:22px;font-weight:500;letter-spacing:0;text-transform:uppercase;display:inline-block;background:linear-gradient(90deg,#DEDEDE 0%,#868686 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.desk-h{font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:22px;font-weight:500;letter-spacing:0;text-transform:uppercase;display:inline-block;background:linear-gradient(90deg,#DEDEDE 0%,#868686 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .desk-sec p{color:#fff;font-size:16px;line-height:1.65;margin-top:18px;max-width:760px}
 .desk-panels{margin-top:51px}
 /* ===== Compute — desktop alignment with About ===== */
@@ -530,6 +530,7 @@ body[data-route="privacy"] .text-col,body[data-route="disclaimer"] .text-col{max
 #view-contact{min-height:112lvh}
 #view-disclaimer{min-height:112lvh}
 }
+@font-face{font-family:"Inter";src:url("/inter.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 </style>
 </head>
 <body data-route="home">
