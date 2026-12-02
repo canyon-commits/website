@@ -491,6 +491,9 @@ footer>.fline{margin-left:max(58px,calc((100vw - 1280px)/2 + 58px));margin-right
 
 #mmenu .link-row a span{-webkit-text-fill-color:#a6a6a6;color:#a6a6a6}
 body[data-route="about"] #mmenu a[data-route="about"] span,body[data-route="compute"] #mmenu a[data-route="compute"] span,body[data-route="contact"] #mmenu a[data-route="contact"] span{-webkit-text-fill-color:#fff;color:#fff}
+
+.acc-body p{color:#a6a6a6;-webkit-text-fill-color:#a6a6a6}
+.contact-lines .lead{color:#a6a6a6}
 </style>
 </head>
 <body data-route="home">
@@ -700,7 +703,7 @@ body[data-route="about"] #mmenu a[data-route="about"] span,body[data-route="comp
 </footer>
 
 <script>
-var routes=['home','about','contact','privacy','disclaimer','compute'];var paths={home:'/',about:'/about',contact:'/contact',privacy:'/privacy',disclaimer:'/disclaimer','compute':'/compute'};
+var routes=['home','about','contact','privacy','disclaimer','compute'];if('scrollRestoration' in history)history.scrollRestoration='manual';var paths={home:'/',about:'/about',contact:'/contact',privacy:'/privacy',disclaimer:'/disclaimer','compute':'/compute'};
 var burger=document.getElementById('burger'),mmenu=document.getElementById('mmenu');
 var menuTimer=null;
 function toggleMenu(){var open=mmenu.classList.toggle('open');burger.classList.toggle('x',open);burger.setAttribute('aria-expanded',open?'true':'false');if(open){clearTimeout(menuTimer);document.body.classList.add('menu-open');document.body.style.overflow='hidden';mmenu.setAttribute('aria-hidden','false');}else{closeMenu();}}
@@ -718,8 +721,8 @@ function show(route){
   if(route==='about'){ab.classList.remove('anim');void ab.offsetWidth;ab.classList.add('anim');}
   var ct=document.getElementById('view-contact');
   if(route==='contact'){ct.classList.remove('anim');void ct.offsetWidth;ct.classList.add('anim');}
-  clearTimeout(menuTimer);document.body.classList.remove('menu-open');document.body.style.overflow='';
-  window.scrollTo(0,0);
+  clearTimeout(menuTimer);document.body.classList.remove('menu-open');document.body.style.overflow='';void document.body.offsetWidth;
+  window.scrollTo(0,0);requestAnimationFrame(function(){window.scrollTo(0,0)});setTimeout(function(){window.scrollTo(0,0)},600);
 }
 document.querySelectorAll('a[data-route]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var r=a.getAttribute('data-route');if(location.pathname===paths[r])show(r);else{history.pushState(null,'',paths[r]);show(r);}})});
 window.addEventListener('popstate',function(){show(routeFromLocation())});
