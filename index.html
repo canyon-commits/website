@@ -458,7 +458,7 @@ body[data-route="privacy"] .hero-page .text-col,body[data-route="disclaimer"] .h
 <header>
   <div class="hbar">
     <a href="/" data-route="home" class="logo"><img src="/canyon-global-oneline.svg" alt="Canyon Global"></a>
-    <button id="burger" aria-label="Menu" onclick="toggleMenu()"><i></i><i></i></button>
+    <button id="burger" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()"><i></i><i></i></button>
   </div>
 </header>
 <div id="mmenu" aria-hidden="true">
@@ -535,8 +535,8 @@ body[data-route="privacy"] .hero-page .text-col,body[data-route="disclaimer"] .h
         <button type="button" class="desk-tab active" data-side="Buy">Buy</button>
         <button type="button" class="desk-tab" data-side="Sell">Sell</button>
       </div>
-      <input class="desk-input" id="deskNote" type="text" placeholder="e.g. 512 H100s for 12 months" autocomplete="off">
-      <input class="desk-input" id="deskEmail" type="email" placeholder="Company email" autocomplete="email">
+      <input class="desk-input" id="deskNote" type="text" placeholder="e.g. 512 H100s for 12 months" autocomplete="off" aria-label="Request details">
+      <input class="desk-input" id="deskEmail" type="email" placeholder="Company email" autocomplete="email" aria-label="Company email">
       <input type="checkbox" name="botcheck" id="deskBot" style="display:none">
       <button type="button" class="desk-go" id="deskGo">Request Quote</button>
       <p class="desk-err" id="deskErr">Something went wrong. Please contact the desk directly below.</p>
@@ -663,7 +663,7 @@ body[data-route="privacy"] .hero-page .text-col,body[data-route="disclaimer"] .h
 var routes=['home','about','contact','privacy','disclaimer','compute'];var paths={home:'/',about:'/about',contact:'/contact',privacy:'/privacy',disclaimer:'/disclaimer','compute':'/compute'};
 var burger=document.getElementById('burger'),mmenu=document.getElementById('mmenu');
 var menuTimer=null;
-function toggleMenu(){var open=mmenu.classList.toggle('open');burger.classList.toggle('x',open);if(open){clearTimeout(menuTimer);document.body.classList.add('menu-open');document.body.style.overflow='hidden';mmenu.setAttribute('aria-hidden','false');}else{closeMenu();}}
+function toggleMenu(){var open=mmenu.classList.toggle('open');burger.classList.toggle('x',open);burger.setAttribute('aria-expanded',open?'true':'false');if(open){clearTimeout(menuTimer);document.body.classList.add('menu-open');document.body.style.overflow='hidden';mmenu.setAttribute('aria-hidden','false');}else{closeMenu();}}
 function closeMenu(){mmenu.classList.remove('open');burger.classList.remove('x');mmenu.setAttribute('aria-hidden','true');clearTimeout(menuTimer);menuTimer=setTimeout(function(){document.body.classList.remove('menu-open');document.body.style.overflow='';},560);}
 function routeFromLocation(){var h=(location.hash||'').replace('#','').replace('/','');if(routes.indexOf(h)>-1)return h;var p=location.pathname.replace(/\//g,'');if(routes.indexOf(p)>-1)return p;return 'home'}
 function show(route){
