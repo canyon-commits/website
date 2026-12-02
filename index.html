@@ -311,6 +311,38 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 .acc-head{padding-left:28px;padding-right:28px}
 .acc-body p{padding-left:28px;padding-right:28px}
 @media(min-width:901px){.acc-head{padding-left:44px;padding-right:44px}.acc-body p{padding-left:44px;padding-right:44px}}
+
+/* ===== GPU Compute page ===== */
+#view-gpu-compute{min-height:100lvh}
+@media(max-width:900px){#view-gpu-compute{min-height:112lvh}}
+#view-gpu-compute .hero-page .wrap-narrow{text-align:center}
+#view-gpu-compute .hero-page h1{display:inline-block;background:linear-gradient(90deg,#DEDEDE 0%,#868686 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+#mmenu.open .link-row:nth-child(3){transition-delay:.32s}
+.compute-hero .wrap-narrow{text-align:center}
+.compute-hero p{margin-left:auto;margin-right:auto}
+.desk-cta{margin-top:38px}
+.desk-btn{display:inline-block;padding:19px 52px;border-radius:999px;text-transform:uppercase;background:linear-gradient(100deg,#A8A3A1,#BDB8B6 45%,#CCC7C5 75%,#CFCAC8);color:#000;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:16px;letter-spacing:0;text-decoration:none}
+.alumni{margin-top:76px}
+.alumni-label{text-align:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#9A9A9A;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif}
+.logo-marquee{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.logo-track{display:flex;width:max-content;animation:marquee 48s linear infinite}
+.logo-set{display:flex;align-items:center;gap:96px;padding-right:96px}
+.logo-item{display:flex;align-items:center;flex:none;opacity:.85}
+.logo-item img,.logo-item svg{filter:grayscale(1)}
+.logo-item.gs img{height:54px;width:auto;display:block}
+.logo-item.nscale img{height:21px;width:auto;display:block}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.logo-track{animation:none}}
+.desk-sec{margin-top:88px}
+.desk-h{font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:30px;font-weight:500;letter-spacing:0;display:inline-block;background:linear-gradient(90deg,#DEDEDE 0%,#868686 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.desk-sec p{color:#fff;font-size:16px;line-height:1.65;margin-top:18px;max-width:760px}
+.desk-boxes{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:88px;padding-bottom:0}
+@media(max-width:700px){.desk-boxes{grid-template-columns:1fr}}
+.desk-box{background:#111111;border:1px solid rgba(255,255,255,.15);padding:38px 42px}
+.desk-box h3{font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:24px;font-weight:500;letter-spacing:0;display:inline-block;background:linear-gradient(90deg,#DEDEDE 0%,#868686 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.desk-box p{color:#fff;font-size:16px;line-height:1.65;margin-top:14px}
+.desk-final{margin-top:88px;padding-bottom:40px}
+.desk-final .wrap-narrow{text-align:center}
 </style>
 </head>
 <body data-route="home">
@@ -324,6 +356,7 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 <div id="mmenu" aria-hidden="true">
   <nav>
     <span class="link-row"><a href="/about" data-route="about"><span>About</span></a></span>
+    <span class="link-row"><a href="/gpu-compute" data-route="gpu-compute"><span>Compute</span></a></span>
     <span class="link-row"><a href="/contact" data-route="contact"><span>Contact</span></a></span>
   </nav>
 </div>
@@ -375,6 +408,46 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
       </div>
     </div>
   </section>
+</main>
+
+
+<!-- ================= GPU COMPUTE ================= -->
+<main class="view subpage" id="view-gpu-compute">
+  <div class="hero-page">
+    <div class="wrap-narrow"><h1>Compute</h1></div>
+  </div>
+
+  <section class="intro compute-hero"><div class="wrap-narrow">
+    <p>Direct access to dedicated GPU clusters at fixed rates. We match institutional buyers with vetted compute sellers.</p>
+    <p class="desk-cta"><a class="desk-btn" href="mailto:francesco@canyongm.com?subject=Compute%20Desk%20Inquiry%20%E2%80%94%20Buy%20%2F%20Sell%20GPU%20Capacity">Contact Desk</a></p>
+  </div></section>
+
+  <section class="alumni">
+    <p class="alumni-label">Built by alumni from</p>
+    <div class="logo-marquee"><div class="logo-track"><div class="logo-set"><span class="logo-item gs"><img src="/gs-wordmark.svg" alt="Goldman Sachs"></span><span class="logo-item nscale"><img src="/nscale-logo.svg" alt="Nscale"></span></div><div class="logo-set"><span class="logo-item gs"><img src="/gs-wordmark.svg" alt="Goldman Sachs"></span><span class="logo-item nscale"><img src="/nscale-logo.svg" alt="Nscale"></span></div><div class="logo-set"><span class="logo-item gs"><img src="/gs-wordmark.svg" alt="Goldman Sachs"></span><span class="logo-item nscale"><img src="/nscale-logo.svg" alt="Nscale"></span></div><div class="logo-set"><span class="logo-item gs"><img src="/gs-wordmark.svg" alt="Goldman Sachs"></span><span class="logo-item nscale"><img src="/nscale-logo.svg" alt="Nscale"></span></div><div class="logo-set"><span class="logo-item gs"><img src="/gs-wordmark.svg" alt="Goldman Sachs"></span><span class="logo-item nscale"><img src="/nscale-logo.svg" alt="Nscale"></span></div><div class="logo-set"><span class="logo-item gs"><img src="/gs-wordmark.svg" alt="Goldman Sachs"></span><span class="logo-item nscale"><img src="/nscale-logo.svg" alt="Nscale"></span></div></div></div>
+  </section>
+
+  <section class="desk-sec"><div class="wrap-narrow">
+    <h2 class="desk-h">What We Do</h2>
+    <p>We broker dedicated GPU capacity—H100, H200, B200, and B300—from short-term reservations to multi-year contracts.</p>
+    <p>Tell us the GPU type, cluster size, start date, and term. We return a firm GPU-hour quote from vetted data centers, neoclouds, and fleet owners.</p>
+    <p>We arrange and match the trade. Capacity and payment settle directly between counterparties.</p>
+  </div></section>
+
+  <div class="wrap-narrow desk-boxes">
+    <section class="desk-box">
+      <h3>For Buyers</h3>
+      <p>Access off-market clusters at clear, fixed pricing. One desk, direct contracts, no cloud markup.</p>
+    </section>
+    <section class="desk-box">
+      <h3>For Sellers</h3>
+      <p>Monetize idle or upcoming GPU capacity with vetted institutional buyers. No internal sales team required.</p>
+    </section>
+  </div>
+
+  <section class="desk-sec desk-final"><div class="wrap-narrow">
+    <p class="desk-cta"><a class="desk-btn" href="mailto:francesco@canyongm.com?subject=Compute%20Desk%20Inquiry%20%E2%80%94%20Buy%20%2F%20Sell%20GPU%20Capacity">Contact Desk</a></p>
+  </div></section>
 </main>
 
 <!-- ================= PRIVACY ================= -->
@@ -446,7 +519,7 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 </footer>
 
 <script>
-var routes=['home','about','contact','privacy','disclaimer'];var paths={home:'/',about:'/about',contact:'/contact',privacy:'/privacy',disclaimer:'/disclaimer'};
+var routes=['home','about','contact','privacy','disclaimer','gpu-compute'];var paths={home:'/',about:'/about',contact:'/contact',privacy:'/privacy',disclaimer:'/disclaimer','gpu-compute':'/gpu-compute'};
 var burger=document.getElementById('burger'),mmenu=document.getElementById('mmenu');
 var menuTimer=null;
 function toggleMenu(){var open=mmenu.classList.toggle('open');burger.classList.toggle('x',open);if(open){clearTimeout(menuTimer);document.body.classList.add('menu-open');document.body.style.overflow='hidden';mmenu.setAttribute('aria-hidden','false');}else{closeMenu();}}
@@ -458,7 +531,7 @@ function show(route){
   var el=document.getElementById('view-'+route); if(el)el.classList.add('active');
   document.body.setAttribute('data-route',route);if(location.hash)history.replaceState(null,'',paths[route]);
   document.documentElement.style.background=(route==='privacy'||route==='disclaimer')?'#FAF9F7':'#000';var _tc=document.querySelector('meta[name="theme-color"]');if(_tc)_tc.setAttribute('content',(route==='privacy'||route==='disclaimer')?'#FAF9F7':'#000000');
-  document.title=route==='home'?'Canyon Global | Global Technology Investor':(route==='about'?'About | Canyon Global':(route==='contact'?'Contact | Canyon Global':(route==='privacy'?'Privacy Notice | Canyon Global':'Disclaimer | Canyon Global')));
+  document.title=route==='home'?'Canyon Global | Global Technology Investor':(route==='about'?'About | Canyon Global':(route==='contact'?'Contact | Canyon Global':(route==='privacy'?'Privacy Notice | Canyon Global':(route==='gpu-compute'?'Compute | Canyon Global':'Disclaimer | Canyon Global'))));
   document.querySelectorAll('#mmenu a[data-route]').forEach(function(a){a.classList.toggle('active',a.getAttribute('data-route')===route)});
   var ab=document.getElementById('view-about');
   if(route==='about'){ab.classList.remove('anim');void ab.offsetWidth;ab.classList.add('anim');}

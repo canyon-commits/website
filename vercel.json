@@ -1,1 +1,24 @@
-{"rewrites":[{"source":"/about","destination":"/index.html"},{"source":"/contact","destination":"/index.html"},{"source":"/privacy","destination":"/index.html"},{"source":"/disclaimer","destination":"/index.html"}]}
+{
+  "rewrites": [
+    {
+      "destination": "/index.html",
+      "source": "/about"
+    },
+    {
+      "destination": "/index.html",
+      "source": "/contact"
+    },
+    {
+      "destination": "/index.html",
+      "source": "/privacy"
+    },
+    {
+      "destination": "/index.html",
+      "source": "/disclaimer"
+    },
+    {
+      "source": "/gpu-compute",
+      "destination": "/index.html"
+    }
+  ]
+}
