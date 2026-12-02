@@ -640,7 +640,7 @@ show(routeFromLocation());
     if(document.getElementById('deskBot').checked)return;
     var note=document.getElementById('deskNote').value.trim();
     var email=document.getElementById('deskEmail').value.trim();
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){fail('Please add your company email so the desk can reply.');return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){fail('Please add your company email.');return;}
     goBtn.disabled=true;goBtn.textContent='Sending\u2026';errEl.style.display='none';
     fetch('/api/inquiry',{
       method:'POST',
