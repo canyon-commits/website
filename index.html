@@ -381,6 +381,11 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 .fcols{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
 .fcol ul{gap:16px}
 .fcol-h{margin-bottom:24px}
+
+header::after{content:"";position:absolute;left:4.5vw;right:4.5vw;bottom:0;height:1px;background:rgba(255,255,255,.38);opacity:0;transition:opacity .3s ease}
+body.past header::after{opacity:1}
+body.past.menu-open header::after{opacity:0}
+body.past[data-route="privacy"] header::after,body.past[data-route="disclaimer"] header::after{background:rgba(0,0,0,.18)}
 </style>
 </head>
 <body data-route="home">
