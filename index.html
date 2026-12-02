@@ -718,6 +718,7 @@ function show(route){
   if(route==='about'){ab.classList.remove('anim');void ab.offsetWidth;ab.classList.add('anim');}
   var ct=document.getElementById('view-contact');
   if(route==='contact'){ct.classList.remove('anim');void ct.offsetWidth;ct.classList.add('anim');}
+  clearTimeout(menuTimer);document.body.classList.remove('menu-open');document.body.style.overflow='';
   window.scrollTo(0,0);
 }
 document.querySelectorAll('a[data-route]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var r=a.getAttribute('data-route');if(location.pathname===paths[r])show(r);else{history.pushState(null,'',paths[r]);show(r);}})});
