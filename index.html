@@ -441,7 +441,7 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
       <input class="desk-input" id="deskNote" type="text" placeholder="e.g. 512 H100s for 12 months" autocomplete="off">
       <input class="desk-input" id="deskEmail" type="email" placeholder="Your email" autocomplete="email">
       <input type="checkbox" name="botcheck" id="deskBot" style="display:none">
-      <button type="button" class="desk-go" id="deskGo">Get a Price</button>
+      <button type="button" class="desk-go" id="deskGo">Request Quote</button>
       <p class="desk-err" id="deskErr">Something went wrong. Please contact the desk directly below.</p>
       <div class="desk-done" id="deskDone"><p>Received. We will come back with a firm quote.</p></div>
     </div>
@@ -635,7 +635,7 @@ show(routeFromLocation());
   tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.classList.remove('active')});t.classList.add('active');side=t.getAttribute('data-side');});});
   var goBtn=document.getElementById('deskGo');
   var errEl=document.getElementById('deskErr');
-  function fail(msg){goBtn.disabled=false;goBtn.textContent='Get a Price';errEl.textContent=msg;errEl.style.display='block';}
+  function fail(msg){goBtn.disabled=false;goBtn.textContent='Request Quote';errEl.textContent=msg;errEl.style.display='block';}
   function go(){
     if(document.getElementById('deskBot').checked)return;
     var note=document.getElementById('deskNote').value.trim();
