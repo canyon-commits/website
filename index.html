@@ -560,6 +560,14 @@ body[data-route="privacy"] .text-col,body[data-route="disclaimer"] .text-col{max
 #view-compute .desk-box-form{margin-left:0}
 #view-compute .desk-direct{max-width:640px}
 }
+
+@media(max-width:900px){.hero-quote{font-size:32px}}
+
+#view-privacy h1,#view-disclaimer h1{font-size:32px}
+@media(min-width:901px){#view-privacy h1,#view-disclaimer h1{font-size:48px}}
+
+#mmenu .link-row a{font-size:32px}
+@media(min-width:901px){#mmenu .link-row a{font-size:48px}}
 </style>
 </head>
 <body data-route="home">
@@ -683,7 +691,7 @@ body[data-route="privacy"] .text-col,body[data-route="disclaimer"] .text-col{max
 <!-- ================= PRIVACY ================= -->
 <main class="view subpage" id="view-privacy">
   <div class="hero-page hero-short">
-    <div class="text-col" style="padding-bottom:0"><h1>Privacy Notice</h1></div>
+    <div class="text-col" style="padding-bottom:0"><h1>Privacy policy</h1></div>
   </div>
   <div class="text-col">
       <div class="rule"></div>
@@ -760,7 +768,7 @@ body[data-route="privacy"] .text-col,body[data-route="disclaimer"] .text-col{max
       <div class="fmenu">
         <ul>
           <li><a href="/disclaimer" data-route="disclaimer">Disclaimer</a></li>
-          <li><a href="/privacy" data-route="privacy">Privacy Notice</a></li>
+          <li><a href="/privacy" data-route="privacy">Privacy policy</a></li>
         </ul>
       </div>
     </div>
@@ -780,7 +788,7 @@ function show(route){
   var el=document.getElementById('view-'+route); if(el)el.classList.add('active');
   document.body.setAttribute('data-route',route);if(location.hash)history.replaceState(null,'',paths[route]);
   document.documentElement.style.background=(route==='privacy'||route==='disclaimer')?'#000':'#000';var _tc=document.querySelector('meta[name="theme-color"]');if(_tc)_tc.setAttribute('content',(route==='privacy'||route==='disclaimer')?'#000000':'#000000');
-  document.title=route==='home'?'Canyon Global | Global Technology Investor':(route==='about'?'About | Canyon Global':(route==='contact'?'Contact | Canyon Global':(route==='privacy'?'Privacy Notice | Canyon Global':(route==='compute'?'Compute | Canyon Global':'Disclaimer | Canyon Global'))));
+  document.title=route==='home'?'Canyon Global | Global Technology Investor':(route==='about'?'About | Canyon Global':(route==='contact'?'Contact | Canyon Global':(route==='privacy'?'Privacy policy | Canyon Global':(route==='compute'?'Compute | Canyon Global':'Disclaimer | Canyon Global'))));
   document.querySelectorAll('#mmenu a[data-route]').forEach(function(a){a.classList.toggle('active',a.getAttribute('data-route')===route)});
   var ab=document.getElementById('view-about');
   if(route==='about'){ab.classList.remove('anim');void ab.offsetWidth;ab.classList.add('anim');}
