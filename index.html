@@ -509,6 +509,17 @@ body[data-route="about"] #mmenu a[data-route="about"] span,body[data-route="comp
 .lock-div{width:1px;height:16px;background:rgba(255,255,255,.35)}
 .lock-word{font-size:15px;font-weight:400;color:#a6a6a6;-webkit-text-fill-color:#a6a6a6}
 .text-col a{text-decoration:none}
+
+@media(min-width:901px){
+#view-about .intro .wrap-narrow,#view-about .wrap-narrow.panels{max-width:760px;padding-left:0;padding-right:0}
+#view-compute .desk-sec .wrap-narrow,#view-compute .wrap-narrow.desk-panels{max-width:760px;padding-left:0;padding-right:0}
+#view-contact .contact-grid{display:block}
+#view-contact .contact-grid h1{display:block;text-align:center}
+#view-contact .contact-lines{display:grid;grid-template-columns:repeat(3,1fr);gap:64px;width:100%;max-width:980px;margin-left:auto;margin-right:auto}
+#view-contact .contact-lines .lead{max-width:none}
+#view-contact .contact-lines .lead + .lead{border-top:0;padding-top:0;margin-top:0}
+.hero-quote{font-size:clamp(52px,4.5vw,68px);max-width:1160px}
+}
 </style>
 </head>
 <body data-route="home">
