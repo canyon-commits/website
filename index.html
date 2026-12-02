@@ -275,6 +275,15 @@ body[data-route="privacy"] .flegal,body[data-route="disclaimer"] .flegal{color:#
 
 /* ===== Footer lines closer still ===== */
 .flegal-row{margin-top:56px}
+.fcols{display:flex;gap:120px}
+.fcol-h{font-size:12px;font-weight:500;color:#EDEDED;margin:0 0 18px;letter-spacing:0}
+.fcol ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.fcol li{font-size:12px;color:#a6a6a6}
+.fcol a{color:#a6a6a6;text-decoration:none}
+.fcol a:hover{color:#DEDEDE}
+@media(min-width:768px){.fcol-h,.fcol li{font-size:16px}}
+.flegal-row{justify-content:space-between;align-items:center}
+@media(max-width:900px){.fcols{gap:56px}.flegal-row{flex-direction:column;align-items:flex-start;gap:20px}.flegal-row .fmenu{order:-1}.flegal-row .fmenu ul{margin-left:-11px}}
 @media(max-width:900px){.flegal-row{margin-top:20px}}
 
 /* ===== Contact — offices as a sentence, no box ===== */
@@ -530,16 +539,32 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 <!-- ================= FOOTER — TB: grey-gradient panel, logo left / links centre / © right ================= -->
 <footer>
   <div class="fwrap">
-    <div class="frow">
+    <div class="fcols">
+      <div class="fcol">
+        <p class="fcol-h">Firm</p>
+        <ul>
+          <li><a href="/about" data-route="about">About</a></li>
+          <li><a href="/compute" data-route="compute">Compute</a></li>
+          <li><a href="/contact" data-route="contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <p class="fcol-h">Offices</p>
+        <ul>
+          <li>New York</li>
+          <li>Palo Alto</li>
+          <li>Hong Kong</li>
+        </ul>
+      </div>
+    </div>
+    <div class="flegal-row">
+      <p class="fcopy">© 2026 Canyon Global. All rights reserved.</p>
       <div class="fmenu">
         <ul>
           <li><a href="/disclaimer" data-route="disclaimer">Disclaimer</a></li>
           <li><a href="/privacy" data-route="privacy">Privacy Notice</a></li>
         </ul>
       </div>
-    </div>
-    <div class="flegal-row">
-      <p class="fcopy">© 2026 Canyon Global. All rights reserved.</p>
     </div>
   </div>
 </footer>
