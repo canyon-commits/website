@@ -808,7 +808,7 @@ show(routeFromLocation());
     h.classList.add('go');
     var btn=document.querySelector('.hero-btn');
     var sub=document.querySelector('.hero-sub');
-    if(btn){var total=Math.round((lines.length-1)*200+1700);
+    if(btn){var total=Math.round(((lines.length-1)*200+1700)*0.5);
       if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)total=0;
       setTimeout(function(){if(sub)sub.classList.add('show');btn.classList.add('show');},total);}
   }
