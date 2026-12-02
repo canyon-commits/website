@@ -299,8 +299,8 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 
 /* ===== About — scroll reveal: sections fade in as you scroll ===== */
 #view-about.anim .acc{animation:none}
-#view-about.reveal-on .acc,#view-gpu-compute.reveal-on .acc{opacity:0;transform:translateY(18px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
-#view-about.reveal-on .acc.inview,#view-gpu-compute.reveal-on .acc.inview{opacity:1;transform:none}
+#view-about.reveal-on .acc,#view-compute.reveal-on .acc{opacity:0;transform:translateY(18px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
+#view-about.reveal-on .acc.inview,#view-compute.reveal-on .acc.inview{opacity:1;transform:none}
 
 /* ===== Body copy — slightly smaller (display/caps sizes unchanged) ===== */
 .intro p,.acc-body p,.contact-grid .lead,.text-col p{font-size:16px}
@@ -313,10 +313,10 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 @media(min-width:901px){.acc-head{padding-left:44px;padding-right:44px}.acc-body p{padding-left:44px;padding-right:44px}}
 
 /* ===== GPU Compute page ===== */
-#view-gpu-compute{min-height:100lvh}
-@media(max-width:900px){#view-gpu-compute{min-height:112lvh}}
-#view-gpu-compute .hero-page .wrap-narrow{text-align:center}
-#view-gpu-compute .hero-page h1{display:inline-block;background:linear-gradient(90deg,#DEDEDE 0%,#868686 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+#view-compute{min-height:100lvh}
+@media(max-width:900px){#view-compute{min-height:112lvh}}
+#view-compute .hero-page .wrap-narrow{text-align:center}
+#view-compute .hero-page h1{display:inline-block;background:linear-gradient(90deg,#DEDEDE 0%,#868686 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 #mmenu.open .link-row:nth-child(3){transition-delay:.32s}
 .compute-hero .wrap-narrow{text-align:center}
 .compute-hero p{margin-left:auto;margin-right:auto}
@@ -338,7 +338,7 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 .desk-sec p{color:#fff;font-size:16px;line-height:1.65;margin-top:18px;max-width:760px}
 .desk-panels{margin-top:88px}
 /* ===== Compute — desktop alignment with About ===== */
-@media(min-width:901px){#view-gpu-compute .wrap-narrow{max-width:1060px}#view-gpu-compute .hero-page{padding-top:128px}.desk-h{font-size:clamp(22px,2vw,30px)}.alumni-label{font-size:14px}}
+@media(min-width:901px){#view-compute .wrap-narrow{max-width:1060px}#view-compute .hero-page{padding-top:128px}.desk-h{font-size:clamp(22px,2vw,30px)}.alumni-label{font-size:14px}}
 </style>
 </head>
 <body data-route="home">
@@ -352,7 +352,7 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 <div id="mmenu" aria-hidden="true">
   <nav>
     <span class="link-row"><a href="/about" data-route="about"><span>About</span></a></span>
-    <span class="link-row"><a href="/gpu-compute" data-route="gpu-compute"><span>Compute</span></a></span>
+    <span class="link-row"><a href="/compute" data-route="compute"><span>Compute</span></a></span>
     <span class="link-row"><a href="/contact" data-route="contact"><span>Contact</span></a></span>
   </nav>
 </div>
@@ -407,8 +407,8 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 </main>
 
 
-<!-- ================= GPU COMPUTE ================= -->
-<main class="view subpage" id="view-gpu-compute">
+<!-- ================= COMPUTE ===================== -->
+<main class="view subpage" id="view-compute">
   <div class="hero-page">
     <div class="wrap-narrow"><h1>Compute</h1></div>
   </div>
@@ -512,7 +512,7 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 </footer>
 
 <script>
-var routes=['home','about','contact','privacy','disclaimer','gpu-compute'];var paths={home:'/',about:'/about',contact:'/contact',privacy:'/privacy',disclaimer:'/disclaimer','gpu-compute':'/gpu-compute'};
+var routes=['home','about','contact','privacy','disclaimer','compute'];var paths={home:'/',about:'/about',contact:'/contact',privacy:'/privacy',disclaimer:'/disclaimer','compute':'/compute'};
 var burger=document.getElementById('burger'),mmenu=document.getElementById('mmenu');
 var menuTimer=null;
 function toggleMenu(){var open=mmenu.classList.toggle('open');burger.classList.toggle('x',open);if(open){clearTimeout(menuTimer);document.body.classList.add('menu-open');document.body.style.overflow='hidden';mmenu.setAttribute('aria-hidden','false');}else{closeMenu();}}
@@ -524,7 +524,7 @@ function show(route){
   var el=document.getElementById('view-'+route); if(el)el.classList.add('active');
   document.body.setAttribute('data-route',route);if(location.hash)history.replaceState(null,'',paths[route]);
   document.documentElement.style.background=(route==='privacy'||route==='disclaimer')?'#FAF9F7':'#000';var _tc=document.querySelector('meta[name="theme-color"]');if(_tc)_tc.setAttribute('content',(route==='privacy'||route==='disclaimer')?'#FAF9F7':'#000000');
-  document.title=route==='home'?'Canyon Global | Global Technology Investor':(route==='about'?'About | Canyon Global':(route==='contact'?'Contact | Canyon Global':(route==='privacy'?'Privacy Notice | Canyon Global':(route==='gpu-compute'?'Compute | Canyon Global':'Disclaimer | Canyon Global'))));
+  document.title=route==='home'?'Canyon Global | Global Technology Investor':(route==='about'?'About | Canyon Global':(route==='contact'?'Contact | Canyon Global':(route==='privacy'?'Privacy Notice | Canyon Global':(route==='compute'?'Compute | Canyon Global':'Disclaimer | Canyon Global'))));
   document.querySelectorAll('#mmenu a[data-route]').forEach(function(a){a.classList.toggle('active',a.getAttribute('data-route')===route)});
   var ab=document.getElementById('view-about');
   if(route==='about'){ab.classList.remove('anim');void ab.offsetWidth;ab.classList.add('anim');}
@@ -582,7 +582,7 @@ show(routeFromLocation());
 <script>
 /* About — reveal each section when it scrolls into view */
 (function(){
-  ['view-about','view-gpu-compute'].forEach(function(id){
+  ['view-about','view-compute'].forEach(function(id){
   var view=document.getElementById(id);if(!view)return;
   var accs=view.querySelectorAll('.acc');if(!accs.length)return;
   if(!('IntersectionObserver' in window))return;

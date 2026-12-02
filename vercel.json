@@ -17,7 +17,7 @@
       "source": "/disclaimer"
     },
     {
-      "source": "/gpu-compute",
+      "source": "/compute",
       "destination": "/index.html"
     }
   ]
