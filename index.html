@@ -58,7 +58,7 @@ body.menu-open header{transform:none!important}
 #mmenu{position:fixed;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.05) 0%,rgba(255,255,255,0) 42%),radial-gradient(120% 90% at 85% 0%,#282828 0%,rgba(40,40,40,0) 54%),radial-gradient(90% 70% at 10% 6%,#1C1C1C 0%,rgba(0,0,0,0) 55%),radial-gradient(105% 85% at 8% 105%,#1E1E1E 0%,rgba(0,0,0,0) 56%),radial-gradient(75% 60% at 28% 26%,#171717 0%,rgba(0,0,0,0) 62%),radial-gradient(60% 50% at 68% 78%,#121212 0%,rgba(0,0,0,0) 60%),radial-gradient(145% 115% at 50% 42%,rgba(0,0,0,0) 52%,rgba(0,0,0,.52) 100%),linear-gradient(180deg,#0B0B0B 0%,#000 55%,#070707 100%);z-index:9998;transform:none;clip-path:inset(0 0 100% 0);-webkit-clip-path:inset(0 0 100% 0);pointer-events:none;visibility:hidden;transition:clip-path .55s cubic-bezier(.22,1,.36,1),-webkit-clip-path .55s cubic-bezier(.22,1,.36,1),visibility 0s linear .55s;display:flex;flex-direction:column;justify-content:flex-start;padding:120px 4.5vw 0;overflow:hidden;touch-action:manipulation}
 #mmenu.open{transform:none;clip-path:inset(0 0 0% 0);-webkit-clip-path:inset(0 0 0% 0);pointer-events:auto;visibility:visible;transition:clip-path .55s cubic-bezier(.22,1,.36,1),-webkit-clip-path .55s cubic-bezier(.22,1,.36,1),visibility 0s}
 #mmenu nav{margin:6vh 0 0}
-#mmenu .link-row{display:block;border-bottom:1px solid rgba(255,255,255,.16);opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s ease}
+#mmenu .link-row{display:block;border-bottom:1px solid rgba(255,255,255,.3);opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s ease}
 #mmenu.open .link-row{opacity:1;transform:none}
 #mmenu.open .link-row:nth-child(1){transition-delay:.16s}
 #mmenu.open .link-row:nth-child(2){transition-delay:.24s}
@@ -158,17 +158,7 @@ footer{background:linear-gradient(100deg,#A8A3A1 0%,#BDB8B6 45%,#CCC7C5 75%,#CFC
 body.past header{background:#000}
 body.past.menu-open header{background:transparent}
 .fmenu a{font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400}
-body[data-route="privacy"],body[data-route="disclaimer"]{background:#FAF9F7}
-body[data-route="privacy"] .hero-page h1,body[data-route="disclaimer"] .hero-page h1{color:#000}
-body[data-route="privacy"] .text-col p,body[data-route="disclaimer"] .text-col p{color:#000}
-body[data-route="privacy"] .text-col h2,body[data-route="disclaimer"] .text-col h2{color:#000}
-body[data-route="privacy"] .text-col .eff,body[data-route="disclaimer"] .text-col .eff{color:#000}
-body[data-route="privacy"] .logo,body[data-route="disclaimer"] .logo{color:#000}
-body[data-route="privacy"] #burger i,body[data-route="disclaimer"] #burger i{background:#000}
-body.past[data-route="privacy"] header,body.past[data-route="disclaimer"] header{background:#FAF9F7}
-body[data-route="privacy"].menu-open .logo,body[data-route="disclaimer"].menu-open .logo{color:#fff;-webkit-text-fill-color:#fff}
-body[data-route="privacy"].menu-open #burger i,body[data-route="disclaimer"].menu-open #burger i{background:#fff}
-body.past[data-route="privacy"].menu-open header,body.past[data-route="disclaimer"].menu-open header{background:transparent}
+body[data-route="privacy"] .hero-page h1,body[data-route="disclaimer"] .hero-page h1{display:inline-block;background:linear-gradient(90deg,#DEDEDE 0%,#868686 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .rule{height:1px;background:#A3A3A3;margin-bottom:56px}
 @media(max-width:900px){.hero-short h1{font-size:clamp(29px,5.1vw,72px)}.hero-page h1,.contact-grid h1{font-size:clamp(34px,5.8vw,88px)}.acc-head h2,.offices-panel li{font-size:22px}.offices-panel li{font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300}}
 @media(min-width:901px){.hero-quote{font-size:clamp(44px,4.2vw,58px);max-width:1080px}.hero-page{padding:150px 0 70px}.hero-page h1{font-size:clamp(40px,4.6vw,64px)}.hero-short h1{font-size:clamp(34px,3.6vw,50px)}.acc{margin-bottom:20px}.acc-head{padding:30px 44px}.acc-head h2{font-size:clamp(22px,2vw,30px)}.acc-ic{width:28px;height:28px}.acc-body p{padding:0 44px 40px;max-width:760px}.panels{padding-bottom:90px}.contact-grid h1{font-size:38px}.offices-panel{padding:44px 48px}.offices-panel li{font-size:clamp(22px,2vw,30px);padding:16px 0}.fwrap{padding-top:80px}.wrap-narrow.panels{max-width:1060px}#view-about .wrap-narrow,#view-contact .wrap-narrow{max-width:1060px}#view-about .hero-page{padding-top:128px}.contact-sec{padding-top:150px}}
@@ -260,7 +250,7 @@ header{height:calc(80px + env(safe-area-inset-top));padding-top:env(safe-area-in
 .acc-ic::before,.acc-ic::after{background:#fff}
 .acc-body p{color:#a6a6a6}
 .offices-panel .eyebrow{color:#DEDEDE}
-.offices-panel li{border-top-color:rgba(255,255,255,.14)}
+.offices-panel li{border-top-color:rgba(255,255,255,.3)}
 .offices-panel li span{background:linear-gradient(90deg,#DEDEDE 0%,#868686 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 
 /* ===== Footer all black, no line, no logo ===== */
@@ -310,8 +300,7 @@ body.scrolled header{transform:none}
 header .logo img{display:block;height:15px;width:auto}
 @media(min-width:768px){header .logo img{height:18px}}
 @media(max-width:359px){header .logo img{height:13px}}
-body[data-route="privacy"] .logo img,body[data-route="disclaimer"] .logo img{filter:invert(1)}
-body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].menu-open .logo img{filter:none}
+
 
 /* ===== About — scroll reveal: sections fade in as you scroll ===== */
 #view-about.anim .acc{animation:none}
@@ -323,7 +312,7 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 @media(min-width:768px){.intro p,.acc-body p,.contact-grid .lead,.text-col p{font-size:16px}}
 
 /* ===== About — Aolani-style boxes ===== */
-.acc{background:#111111;border:1px solid rgba(255,255,255,.15);border-radius:0}
+.acc{background:#111111;border:1px solid rgba(255,255,255,.3);border-radius:0}
 .acc-head{padding-left:28px;padding-right:28px}
 .acc-body p{padding-left:28px;padding-right:28px}
 @media(min-width:901px){.acc-head{padding-left:44px;padding-right:44px}.acc-body p{padding-left:44px;padding-right:44px}}
@@ -339,12 +328,12 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 .compute-hero p.lead-left{text-align:left}
 .desk-cta{margin-top:38px}
 .desk-btn{display:inline-block;padding:19px 52px;border-radius:999px;text-transform:uppercase;background:linear-gradient(100deg,#A8A3A1,#BDB8B6 45%,#CCC7C5 75%,#CFCAC8);color:#000;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:16px;letter-spacing:0;text-decoration:none}
-.desk-box-form{max-width:640px;margin:44px auto 0;background:#111111;border:1px solid rgba(255,255,255,.15);padding:28px;text-align:left}
+.desk-box-form{max-width:640px;margin:44px auto 0;background:#111111;border:1px solid rgba(255,255,255,.3);padding:28px;text-align:left}
 @media(min-width:901px){.desk-box-form{padding:36px 44px}}
 .desk-tabs{display:flex;background:rgba(255,255,255,.06);padding:4px;gap:4px}
 .desk-tab{flex:1;background:transparent;border:0;color:#DEDEDE;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;font-weight:500;letter-spacing:0;padding:14px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .desk-tab.active{background:linear-gradient(100deg,#A8A3A1,#BDB8B6 45%,#CCC7C5 75%,#CFCAC8);color:#000}
-.desk-input{width:100%;box-sizing:border-box;margin-top:20px;background:#0B0B0B;border:1px solid rgba(255,255,255,.15);color:#fff;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0;padding:16px 18px;outline:none;border-radius:0;-webkit-appearance:none;appearance:none}
+.desk-input{width:100%;box-sizing:border-box;margin-top:20px;background:#0B0B0B;border:1px solid rgba(255,255,255,.3);color:#fff;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0;padding:16px 18px;outline:none;border-radius:0;-webkit-appearance:none;appearance:none}
 .desk-input::placeholder{color:#868686}
 .desk-input:focus{border-color:rgba(255,255,255,.4)}
 .desk-go{display:block;width:100%;margin-top:20px;padding:19px 0;border:0;border-radius:999px;background:linear-gradient(100deg,#A8A3A1,#BDB8B6 45%,#CCC7C5 75%,#CFCAC8);color:#000;font-family:"XVF","Camber","PingFang SC","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;font-size:16px;letter-spacing:0;text-transform:uppercase;cursor:pointer;text-align:center;-webkit-tap-highlight-color:transparent}
@@ -387,7 +376,6 @@ body[data-route="privacy"].menu-open .logo img,body[data-route="disclaimer"].men
 header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:rgba(255,255,255,.1);opacity:0;transition:opacity .3s ease}
 body.past header::after{opacity:1}
 body.past.menu-open header::after{opacity:0}
-body.past[data-route="privacy"] header::after,body.past[data-route="disclaimer"] header::after{background:rgba(0,0,0,.12)}
 </style>
 </head>
 <body data-route="home">
@@ -561,7 +549,7 @@ body.past[data-route="privacy"] header::after,body.past[data-route="disclaimer"]
   <div class="fline"></div>
   <div class="fwrap">
     <img class="flogo" src="/canyon-global-oneline.svg" alt="Canyon Global">
-    <p class="ftag">Canyon is a global technology investor</p>
+    <p class="ftag">Canyon is a global technology investor.</p>
     <div class="fcols">
       <div class="fcol">
         <p class="fcol-h">Firm</p>
@@ -604,7 +592,7 @@ function show(route){
   document.querySelectorAll('.view').forEach(function(v){v.classList.remove('active')});
   var el=document.getElementById('view-'+route); if(el)el.classList.add('active');
   document.body.setAttribute('data-route',route);if(location.hash)history.replaceState(null,'',paths[route]);
-  document.documentElement.style.background=(route==='privacy'||route==='disclaimer')?'#FAF9F7':'#000';var _tc=document.querySelector('meta[name="theme-color"]');if(_tc)_tc.setAttribute('content',(route==='privacy'||route==='disclaimer')?'#FAF9F7':'#000000');
+  document.documentElement.style.background=(route==='privacy'||route==='disclaimer')?'#000':'#000';var _tc=document.querySelector('meta[name="theme-color"]');if(_tc)_tc.setAttribute('content',(route==='privacy'||route==='disclaimer')?'#000000':'#000000');
   document.title=route==='home'?'Canyon Global | Global Technology Investor':(route==='about'?'About | Canyon Global':(route==='contact'?'Contact | Canyon Global':(route==='privacy'?'Privacy Notice | Canyon Global':(route==='compute'?'Compute | Canyon Global':'Disclaimer | Canyon Global'))));
   document.querySelectorAll('#mmenu a[data-route]').forEach(function(a){a.classList.toggle('active',a.getAttribute('data-route')===route)});
   var ab=document.getElementById('view-about');
