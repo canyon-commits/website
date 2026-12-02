@@ -452,7 +452,7 @@ footer>.fline{margin-left:24px;margin-right:24px}
 
 body[data-route="privacy"] .hero-page .text-col,body[data-route="disclaimer"] .hero-page .text-col{text-align:center}
 
-.panels{background:#0A0A0A;border:0;border-radius:16px;padding-bottom:0;padding-left:0;padding-right:0;margin-bottom:90px;margin-left:24px;margin-right:24px}
+.panels{background:transparent;border:0;border-radius:0;padding-bottom:0;margin-bottom:90px}
 .panels .acc{background:transparent;border:0;border-radius:0;margin-bottom:0;overflow:visible}
 .panels .acc + .acc{position:relative}
 .panels .acc + .acc::before{content:"";position:absolute;top:0;left:28px;right:28px;height:1px;background:rgba(255,255,255,.1)}
@@ -460,6 +460,28 @@ body[data-route="privacy"] .hero-page .text-col,body[data-route="disclaimer"] .h
 
 .acc-body p{-webkit-text-fill-color:#fff}
 
+
+/* ===== Desktop: ONE grid — 1280 container, 58px gutters, every element on the same edges ===== */
+@media(min-width:901px){
+.hbar,.wrap,.wrap-narrow,#view-about .wrap-narrow,#view-contact .wrap-narrow,#view-compute .wrap-narrow,.text-col,.fwrap{max-width:1280px;margin-left:auto;margin-right:auto;padding-left:58px;padding-right:58px}
+header::after{left:max(58px,calc((100vw - 1280px)/2 + 58px));right:max(58px,calc((100vw - 1280px)/2 + 58px))}
+footer>.fline{margin-left:max(58px,calc((100vw - 1280px)/2 + 58px));margin-right:max(58px,calc((100vw - 1280px)/2 + 58px))}
+.hero-home{padding-left:max(58px,calc((100vw - 1280px)/2 + 58px));padding-right:max(58px,calc((100vw - 1280px)/2 + 58px))}
+#mmenu{padding-left:max(58px,calc((100vw - 1280px)/2 + 58px));padding-right:max(58px,calc((100vw - 1280px)/2 + 58px))}
+
+.panels{padding-left:0;padding-right:0}
+}
+
+/* no-box rows: flush to the grid, lines above every row */
+#view-about .wrap-narrow.panels,#view-compute .wrap-narrow.panels{width:auto;max-width:1280px;margin-left:auto;margin-right:auto}
+.panels .acc-head{padding-left:0;padding-right:0}
+.panels .acc-body p{padding-left:0;padding-right:0}
+.panels .acc{position:relative}
+.panels .acc::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:rgba(255,255,255,.1)}
+.panels .acc + .acc::before{left:0;right:0}
+@media(min-width:901px){.panels .acc + .acc::before{left:0;right:0}}
+
+.desk-go{border-radius:16px}
 </style>
 </head>
 <body data-route="home">
