@@ -414,6 +414,21 @@ section[data-view]{min-height:100vh;min-height:100lvh}
 #opening-title .qi{padding-bottom:.18em;margin-bottom:-.18em}
 }
 </style>
+<style data-canyon="hero-group">
+/* Home hero: subtitle + Learn More grouped under the title; menu hairlines between links only */
+#opening .opening__copy{justify-content:flex-start;gap:8px}
+#opening .opening__actions{margin-top:41px}
+@media(max-width:760px){
+#opening .opening__copy{gap:12px}
+#opening .opening__actions{margin-top:36px}
+}
+.index__list{border-top:0}
+.index__list li:last-child a{border-bottom:0}
+@media(max-width:900px){
+.hbar{padding-left:var(--space-1);padding-right:var(--space-1)}
+header::after{left:var(--space-1);right:var(--space-1)}
+}
+</style>
 </head>
 <body>
 <!-- header and menu -->
