@@ -463,6 +463,15 @@ header::after{left:var(--space-1);right:var(--space-1)}
 .compute-hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center}
 }
 </style>
+<style data-canyon="compute-placement">
+/* Compute is a standalone business: apart in the menu (below a gap, no group hairline above it) and out of the Firm footer block */
+.index__list li.cg-group-end a{border-bottom:0}
+.index__list li.cg-solo{margin-top:40px}
+#footer .footer__solo{margin-top:24px}
+#footer .footer__solo a{font-size:15px;color:#a6a6a6;text-decoration:none}
+@media(min-width:768px){#footer .footer__solo a{font-size:18px}}
+#footer .footer__solo a:hover{color:#fff}
+</style>
 </head>
 <body>
 <!-- header and menu -->
@@ -476,8 +485,8 @@ header::after{left:var(--space-1);right:var(--space-1)}
   <div class="index__top"></div>
   <ol class="index__list">
     <li><a href="/about" data-route="about"><span class="m-text-3">About</span></a></li>
-    <li><a href="/compute" data-route="compute"><span class="m-text-3">Compute</span></a></li>
-    <li><a href="/contact" data-route="contact"><span class="m-text-3">Contact</span></a></li>
+    <li class="cg-group-end"><a href="/contact" data-route="contact"><span class="m-text-3">Contact</span></a></li>
+    <li class="cg-solo"><a href="https://compute.canyongm.com"><span class="m-text-3">Compute</span></a></li>
   </ol>
 </div>
 
@@ -653,8 +662,7 @@ header::after{left:var(--space-1);right:var(--space-1)}
       <p class="fcol-h">Firm</p>
       <ul>
         <li><a href="/about" data-route="about">About</a></li>
-        <li><a href="/compute" data-route="compute">Compute</a></li>
-        <li><a href="/contact" data-route="contact">Contact</a></li>
+                <li><a href="/contact" data-route="contact">Contact</a></li>
       </ul>
     </div>
     <div class="footer__col">
@@ -666,6 +674,7 @@ header::after{left:var(--space-1);right:var(--space-1)}
       </ul>
     </div>
   </div>
+  <div class="footer__solo"><a href="https://compute.canyongm.com">Canyon Compute</a></div>
   <div class="footer__legal"><p>© 2026 Canyon Global. All rights reserved.</p><ul class="flegal-links"><li><a href="/disclaimer" data-route="disclaimer">Disclaimer</a></li><li><a href="/privacy" data-route="privacy">Privacy policy</a></li></ul></div>
 </footer>
 

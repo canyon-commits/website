@@ -15,10 +15,13 @@
     {
       "destination": "/index.html",
       "source": "/disclaimer"
-    },
+    }
+  ],
+  "redirects": [
     {
       "source": "/compute",
-      "destination": "/index.html"
+      "destination": "https://compute.canyongm.com",
+      "permanent": true
     }
   ]
 }
