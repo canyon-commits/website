@@ -382,6 +382,25 @@ section[data-view]{min-height:100vh;min-height:100lvh}
 #footer .footer__col li{line-height:1.35}
 @media(max-width:900px){#footer .footer__legal{flex-direction:column;align-items:flex-start;gap:24px}}
 </style>
+<style>
+/* ===== Round 5: menu panel restored to the source design (links only, no numbers, no labels), opened with his wipe + stagger and closed by his burger; home title lowered; more air above page titles ===== */
+.index{position:fixed;inset:0;z-index:9998;background:#000;display:flex;flex-direction:column;gap:24px;padding:12px var(--space-1) 28px;overflow-y:auto;clip-path:inset(0 0 100% 0);-webkit-clip-path:inset(0 0 100% 0);pointer-events:none;visibility:hidden;transition:clip-path .55s cubic-bezier(.22,1,.36,1),-webkit-clip-path .55s cubic-bezier(.22,1,.36,1),visibility 0s linear .55s;touch-action:manipulation}
+.index.open{clip-path:inset(0 0 0% 0);-webkit-clip-path:inset(0 0 0% 0);pointer-events:auto;visibility:visible;transition:clip-path .55s cubic-bezier(.22,1,.36,1),-webkit-clip-path .55s cubic-bezier(.22,1,.36,1),visibility 0s}
+.index__top{display:flex;align-items:center;justify-content:space-between;min-height:68px;flex:none}
+.index__list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--space-3);border-top:1px solid rgba(255,255,255,.12)}
+.index__list li{opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s ease}
+.index.open .index__list li{opacity:1;transform:none}
+.index.open .index__list li:nth-child(1){transition-delay:.16s}
+.index.open .index__list li:nth-child(2){transition-delay:.24s}
+.index.open .index__list li:nth-child(3){transition-delay:.32s}
+.index__list a{display:flex;align-items:baseline;gap:18px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none}
+@media(hover:hover){.index__list a .m-text-3{transition:transform .45s cubic-bezier(.7,0,.2,1)}.index__list a:hover .m-text-3{transform:translateX(14px)}}
+@media(max-width:760px){.index__list{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.index{padding-left:24px;padding-right:24px}}
+@media(min-width:901px){.index{padding-left:max(58px,calc((100vw - 1280px)/2 + 58px));padding-right:max(58px,calc((100vw - 1280px)/2 + 58px))}}
+#opening .opening__first{padding-top:29vh;padding-top:29svh}
+#about,#compute,#contact,#privacy,#disclaimer{padding-top:clamp(132px,18vh,200px)}
+</style>
 </head>
 <body>
 <!-- header and menu -->
@@ -391,12 +410,13 @@ section[data-view]{min-height:100vh;min-height:100lvh}
     <button id="burger" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()"><i></i><i></i></button>
   </div>
 </header>
-<div id="mmenu" aria-hidden="true">
-  <nav>
-    <span class="link-row"><a href="#about" data-route="about"><span>About</span></a></span>
-    <span class="link-row"><a href="#compute" data-route="compute"><span>Compute</span></a></span>
-    <span class="link-row"><a href="#contact" data-route="contact"><span>Contact</span></a></span>
-  </nav>
+<div class="index" id="cgmenu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+  <div class="index__top"></div>
+  <ol class="index__list">
+    <li><a href="#about"><span class="m-text-3">About</span></a></li>
+    <li><a href="#compute"><span class="m-text-3">Compute</span></a></li>
+    <li><a href="#contact"><span class="m-text-3">Contact</span></a></li>
+  </ol>
 </div>
 
 <main id="main">
@@ -590,7 +610,7 @@ section[data-view]{min-height:100vh;min-height:100lvh}
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 var views = { home: 'opening', about: 'about', compute: 'compute', contact: 'contact', privacy: 'privacy', disclaimer: 'disclaimer' };
 var titles = { home: 'Canyon Global | Global Technology Investor', about: 'About | Canyon Global', compute: 'Compute | Canyon Global', contact: 'Contact | Canyon Global', privacy: 'Privacy policy | Canyon Global', disclaimer: 'Disclaimer | Canyon Global' };
-var burger = document.getElementById('burger'), mmenu = document.getElementById('mmenu');
+var burger = document.getElementById('burger'), mmenu = document.getElementById('cgmenu');
 var menuTimer = null;
 var current = null;
 function toggleMenu(){var open=mmenu.classList.toggle('open');burger.classList.toggle('x',open);burger.setAttribute('aria-expanded',open?'true':'false');if(open){clearTimeout(menuTimer);document.body.classList.add('menu-open');document.body.style.overflow='hidden';mmenu.setAttribute('aria-hidden','false');}else{closeMenu();}}
