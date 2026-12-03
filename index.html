@@ -435,6 +435,21 @@ header::after{left:var(--space-1);right:var(--space-1)}
 .index{padding-left:var(--space-1);padding-right:var(--space-1)}
 }
 </style>
+
+<style data-canyon="menu-state">
+/* Menu: the page you are on is white, the other links grey (#a6a6a6) — keyed to the router's body[data-route], so it follows SPA navigation */
+.index__list a{color:#a6a6a6}
+body[data-route="about"] .index__list a[data-route="about"],
+body[data-route="compute"] .index__list a[data-route="compute"],
+body[data-route="contact"] .index__list a[data-route="contact"]{color:#fff}
+@media(hover:hover){.index__list a:hover{color:#fff}}
+/* Desktop: header bar and header hairline on the footer's edges — var(--space-1) is the token the footer itself uses */
+@media(min-width:901px){
+.hbar{max-width:none;padding-left:var(--space-1);padding-right:var(--space-1)}
+header::after{left:var(--space-1);right:var(--space-1)}
+.index{padding-left:var(--space-1);padding-right:var(--space-1)}
+}
+</style>
 </head>
 <body>
 <!-- header and menu -->
