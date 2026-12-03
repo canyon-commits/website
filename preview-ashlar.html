@@ -369,6 +369,19 @@ body[data-route="about"] #mmenu a[data-route="about"] span,body[data-route="comp
 #privacy .rule,#disclaimer .rule,#privacy .legal,#disclaimer .legal{margin-left:auto;margin-right:auto}
 }
 </style>
+<style>
+/* ===== Round 4: short-page views keep the footer below the fold (live-site rule); footer groups in one column (live-site arrangement) ===== */
+section[data-view]{min-height:100vh;min-height:100lvh}
+@media(min-width:901px){#contact,#disclaimer{min-height:112vh;min-height:112lvh}}
+@media(max-width:900px){#about,#contact,#privacy,#disclaimer{min-height:112vh;min-height:112lvh}}
+#footer .footer__cols{display:block}
+#footer .footer__col{display:block}
+#footer .footer__col + .footer__col{margin-top:24px}
+#footer .fcol-h{color:#EDEDED;margin:0 0 24px}
+#footer .footer__col ul{display:flex;flex-direction:column;gap:24px}
+#footer .footer__col li{line-height:1.35}
+@media(max-width:900px){#footer .footer__legal{flex-direction:column;align-items:flex-start;gap:24px}}
+</style>
 </head>
 <body>
 <!-- header and menu -->
