@@ -450,6 +450,12 @@ header::after{left:var(--space-1);right:var(--space-1)}
 .index{padding-left:var(--space-1);padding-right:var(--space-1)}
 }
 </style>
+<style data-canyon="menu-1col">
+/* Desktop menu: one column, like mobile — About / Compute / Contact stacked full-width; hairlines between links only (list border-top is 0 and the last link has no border-bottom) */
+@media(min-width:901px){
+.index__list{grid-template-columns:minmax(0,1fr)}
+}
+</style>
 </head>
 <body>
 <!-- header and menu -->
