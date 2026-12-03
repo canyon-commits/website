@@ -456,6 +456,13 @@ header::after{left:var(--space-1);right:var(--space-1)}
 .index__list{grid-template-columns:minmax(0,1fr)}
 }
 </style>
+<style data-canyon="compute-hero-center">
+/* Desktop Compute: hero group (eyebrow, title, lead, inquiry box, desk-direct line) vertically centred within the first screen; the section's title-offset padding is replaced by the centred hero zone */
+@media(min-width:901px){
+#compute{padding-top:0}
+.compute-hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center}
+}
+</style>
 </head>
 <body>
 <!-- header and menu -->
@@ -518,6 +525,7 @@ header::after{left:var(--space-1);right:var(--space-1)}
 
 <!-- compute: headline, lead, inquiry box, alumni marquee, What We Do, For Buyers / For Sellers -->
 <section id="compute" data-view="compute" data-cg-section="compute" aria-labelledby="compute-title">
+  <div class="compute-hero">
   <div class="l-grid">
     <div class="sec-head">
       <p class="page-eye">Compute</p>
@@ -538,6 +546,7 @@ header::after{left:var(--space-1);right:var(--space-1)}
     <div class="desk-done" id="deskDone"><p>Your inquiry has been received. The desk will be in touch shortly.</p></div>
   </div>
   <p class="desk-direct"><a href="mailto:desk@canyongm.com?subject=Compute%20Desk%20Inquiry%20%E2%80%94%20Buy%20%2F%20Sell%20GPU%20Capacity">Or contact the desk directly.</a></p>
+  </div>
 
   <div class="alumni">
     <p class="alumni-label">Built by alumni of</p>
