@@ -405,6 +405,14 @@ section[data-view]{min-height:100vh;min-height:100lvh}
 /* Ship fixes: alumni label in natural case, as on canyongm.com */
 .alumni-label{text-transform:none}
 </style>
+<style data-canyon="mobile-hero">
+/* Mobile hero: title on exactly two lines — "Global technology" / "investor" */
+@media(max-width:900px){
+#opening .opening__title{font-size:clamp(30px,10.5vw,64px)}
+#opening .opening__line{display:inline}
+#opening .opening__line:nth-child(3){display:block}
+}
+</style>
 </head>
 <body>
 <!-- header and menu -->
