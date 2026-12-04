@@ -93,6 +93,7 @@ h1{font-size:clamp(34px,4.6vw,64px);font-weight:400;line-height:1;letter-spacing
 @media(min-width:768px){#footer .footer__solo a{font-size:18px}}
 #footer .footer__solo a:hover{color:#fff}
 </style>
+<style data-canyon="header-fix">header{transition:transform .55s cubic-bezier(.22,1,.36,1),background-color .12s ease}header::after{transition:opacity .12s ease}</style>
 </head>
 <body>
 <header>
@@ -146,7 +147,7 @@ var menuTimer = null;
 function toggleMenu(){var open=mmenu.classList.toggle('open');burger.classList.toggle('x',open);burger.setAttribute('aria-expanded',open?'true':'false');if(open){clearTimeout(menuTimer);document.body.classList.add('menu-open');document.body.style.overflow='hidden';mmenu.setAttribute('aria-hidden','false');}else{closeMenu();}}
 function closeMenu(){mmenu.classList.remove('open');burger.classList.remove('x');burger.setAttribute('aria-expanded','false');mmenu.setAttribute('aria-hidden','true');clearTimeout(menuTimer);menuTimer=setTimeout(function(){document.body.classList.remove('menu-open');document.body.style.overflow='';},560);}
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mmenu.classList.contains('open'))toggleMenu();});
-window.addEventListener('scroll',function(){document.body.classList.toggle('past',window.scrollY>40);},{passive:true});
+window.addEventListener('scroll',function(){document.body.classList.toggle('past',window.scrollY>8);},{passive:true});
 </script>
 </body>
 </html>
