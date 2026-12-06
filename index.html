@@ -371,11 +371,15 @@ section[data-view]{min-height:100vh;min-height:100lvh}
 <style data-canyon="hero-group">
 /* Home hero: subtitle + Learn More grouped under the title; menu hairlines between links only */
 #opening .opening__copy{justify-content:flex-start;gap:37px}
-#opening .opening__actions{margin-top:41px}
+#opening .opening__actions{margin-top:41px;flex-direction:column;align-items:flex-start;gap:0}
 @media(max-width:760px){
 #opening .opening__copy{gap:34px}
 #opening .opening__actions{margin-top:51px}
 }
+/* Same treatment as Compute's "Or contact the desk directly." link, left-aligned under Learn More */
+.desk-direct{margin-top:24px;max-width:640px;font-size:16px}
+.desk-direct a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:5px}
+.desk-direct a:hover{text-decoration-color:#fff}
 .index__list{border-top:0}
 .index__list li:last-child a{border-bottom:0}
 @media(max-width:900px){
@@ -450,9 +454,10 @@ header::after{left:var(--space-1);right:var(--space-1)}
     <div class="opening__copy">
       <h1 id="opening-title" class="m-text-2 opening__title"><span class="opening__line qw"><span class="qi">Global</span></span> <span class="opening__line qw"><span class="qi">technology</span></span> <span class="opening__line qw"><span class="qi">investor</span></span></h1>
       <div>
-        <p class="m-text-5 opening__lead">Across buyouts, growth equity, and venture</p>
+        <p class="m-text-5 opening__lead">Across buyouts, growth equity, and venture.</p>
         <div class="opening__actions">
           <a class="m-btn" href="/about" data-route="about"><span class="m-btn__label">Learn More</span></a>
+          <p class="desk-direct"><a href="https://compute.canyongm.com">Or visit Canyon Compute</a></p>
         </div>
       </div>
     </div>
