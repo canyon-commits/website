@@ -197,7 +197,9 @@ body { background: #000; color: #fff; }
 .m-btn { background: #fff; color: #000; }
 .m-btn::before, .m-btn::after { background: #a6a6a6; }
 
-.footer-mark { display: block; height: 11px; width: auto; margin-top: 38px; margin-bottom: 30px; }
+.footer-mark { display: block; height: 12.75px; width: auto; margin-top: 38px; margin-bottom: 30px; }
+@media(min-width:768px){.footer-mark{height:18px}}
+@media(max-width:359px){.footer-mark{height:11.05px}}
 #opening .opening__first { margin-top: 0; }
 #opening .opening__ground { background: #000; }
 #opening .opening__lead { color: #a6a6a6; }
@@ -371,15 +373,27 @@ section[data-view]{min-height:100vh;min-height:100lvh}
 <style data-canyon="hero-group">
 /* Home hero: subtitle + Learn More grouped under the title; menu hairlines between links only */
 #opening .opening__copy{justify-content:flex-start;gap:37px}
-#opening .opening__actions{margin-top:41px;flex-direction:column;align-items:flex-start;gap:0}
+#opening .opening__actions{margin-top:41px;flex-wrap:nowrap}
 @media(max-width:760px){
 #opening .opening__copy{gap:34px}
 #opening .opening__actions{margin-top:51px}
 }
-/* Same treatment as Compute's "Or contact the desk directly." link, left-aligned under Learn More */
-.desk-direct{margin-top:24px;max-width:640px;font-size:16px}
-.desk-direct a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:5px}
+/* Compute desk-direct link, inline to the right of Learn More. No extra height. */
+.desk-direct{margin:0;max-width:none;font-size:16px;line-height:1;white-space:nowrap}
+.desk-direct a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:5px;white-space:nowrap}
 .desk-direct a:hover{text-decoration-color:#fff}
+@media(max-width:400px){
+#opening .opening__actions{column-gap:16px}
+.desk-direct,.desk-direct a{font-size:15px}
+}
+@media(max-width:360px){
+#opening .opening__actions{column-gap:12px}
+.desk-direct,.desk-direct a{font-size:14px}
+#opening .m-btn{padding:0 20px}
+}
+@media(max-width:340px){
+.desk-direct,.desk-direct a{font-size:13px}
+}
 .index__list{border-top:0}
 .index__list li:last-child a{border-bottom:0}
 @media(max-width:900px){
