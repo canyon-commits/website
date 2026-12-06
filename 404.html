@@ -67,7 +67,9 @@ h1{font-size:clamp(34px,4.6vw,64px);font-weight:400;line-height:1;letter-spacing
 /* ===== Footer (same as index.html) ===== */
 #footer{padding:0 var(--space-1) 28px;background:#000;color:#fff}
 #footer .fline{height:1px;background:rgba(255,255,255,.12)}
-.footer-mark{display:block;height:11px;width:auto;margin-top:38px;margin-bottom:30px}
+.footer-mark{display:block;height:12.75px;width:auto;margin-top:38px;margin-bottom:30px}
+@media(min-width:768px){.footer-mark{height:18px}}
+@media(max-width:359px){.footer-mark{height:11.05px}}
 #footer .footer__col + .footer__col{margin-top:24px}
 .fcol-h{font-size:15px;font-weight:500;color:#EDEDED;margin:0 0 24px}
 @media(min-width:768px){.fcol-h{font-size:18px}}
