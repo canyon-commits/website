@@ -1,8 +1,8 @@
 <!doctype html>
 <!--
   PREVIEW ONLY — not deployed.
-  Pages build: separate switchable views (Home / About / Compute / Contact / Privacy / Disclaimer);
-  menu carries About / Compute / Contact only; fonts inlined; metadata and form wiring at parity with canyongm.com.
+  Pages build: separate switchable views (Home / About / Contact / Privacy / Disclaimer);
+  menu carries About and Contact, plus Canyon Compute linking to the Compute subdomain; fonts inlined.
   Adapted to Canyon Global copy from canyongm.com: black background, his line and font colours,
   no menu numbers, no chapter indicator, no fluff labels, his two-line hamburger.
   Wordmarks are inlined copies of /canyon-global-archivo.svg (Archivo Expanded SemiBold) from canyongm.com.
@@ -201,7 +201,7 @@ body { background: #000; color: #fff; }
 #opening .opening__first { margin-top: 0; }
 #opening .opening__ground { background: #000; }
 #opening .opening__lead { color: #a6a6a6; }
-#about, #compute, #privacy, #disclaimer { padding: var(--space-2) var(--space-1); }
+#about, #privacy, #disclaimer { padding: var(--space-2) var(--space-1); }
 .sec-head { grid-column: 1 / 10; }
 .sec-intro { grid-column: 1 / 10; margin-top: 28px; max-width: 640px; font-size: 16px; line-height: 1.65; }
 .page-eye { font-size: 14px; font-weight: 500; color: #a6a6a6; margin: 0 0 18px; }
@@ -218,24 +218,6 @@ body { background: #000; color: #fff; }
 .acc-body p { padding: 0 0 40px; max-width: 760px; font-size: 16px; line-height: 1.65; color: #a6a6a6; opacity: 0; transform: translateY(6px); transition: opacity .55s ease .15s, transform .55s cubic-bezier(.22,1,.36,1) .15s; }
 .acc.open .acc-body p { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {.acc-body p { opacity: 1; transform: none; transition: none; }}
-.desk-box { max-width: 640px; margin-top: 50px; background: #131313; border: 1px solid rgba(255,255,255,.05); padding: 28px; }
-@media (min-width: 901px) {.desk-box { padding: 36px 44px; }}
-.desk-tabs { display: flex; background: rgba(255,255,255,.06); padding: 4px; gap: 4px; }
-.desk-tab { flex: 1; background: transparent; border: 0; color: #DEDEDE; font-family: var(--font-1); font-size: 16px; font-weight: 500; padding: 14px 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-.desk-tab.active { background: #fff; color: #000; }
-.desk-input { width: 100%; box-sizing: border-box; margin-top: 20px; background: #0B0B0B; border: 1px solid rgba(255,255,255,.08); color: #fff; font-family: var(--font-1); font-size: 16px; padding: 16px 18px; outline: none; border-radius: 0; -webkit-appearance: none; appearance: none; }
-.desk-input::placeholder { color: #868686; }
-.desk-input:focus { border-color: rgba(255,255,255,.4); }
-.desk-go { display: block; width: 100%; margin-top: 20px; padding: 15px 0; border: 0; background: #fff; color: #000; font-family: var(--font-1); font-size: 16px; font-weight: 500; cursor: pointer; text-align: center; -webkit-tap-highlight-color: transparent; }
-.desk-go[disabled] { opacity: .55; cursor: default; }
-.desk-done { display: none; padding: 26px 0 10px; text-align: center; }
-.desk-done p { color: #fff; font-size: 16px; line-height: 1.65; }
-.desk-err { display: none; margin-top: 14px; color: #DEDEDE; font-size: 16px; text-align: center; }
-.desk-direct { margin-top: 24px; max-width: 640px; font-size: 16px; }
-.desk-direct a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,.45); text-underline-offset: 5px; }
-.desk-direct a:hover { text-decoration-color: #fff; }
-.wtd { margin-top: 88px; }
-.wtd p { margin-top: 18px; max-width: 760px; font-size: 16px; line-height: 1.65; color: #fff; }
 .contact-blocks { margin-top: 80px; row-gap: 48px; }
 .cblock { grid-column: span 4; display: grid; align-content: start; gap: 8px; }
 .cblock__sub { color: #a6a6a6; }
@@ -265,12 +247,7 @@ body { background: #000; color: #fff; }
 <style data-canyon="pages">[data-view] { display: none; }
 [data-view].active { display: block; }
 #opening .m-btn { border-radius: 999px; }
-.desk-box { border-radius: 16px; }
-.desk-tabs { border-radius: 14px; }
-.desk-tab { border-radius: 10px; }
-.desk-input { border-radius: 10px; }
-.desk-go { border-radius: 16px; }
-/* ===== Round 2: live-site hero animation, centred body, contact scale, burger, centred desk box ===== */
+/* ===== Round 2: live-site hero animation, centred body, contact scale, burger ===== */
 #opening .opening__line{animation:none}
 #opening .opening__lead,#opening .opening__actions{animation:none}
 #opening-title .qi{display:inline-block;opacity:0}
@@ -281,8 +258,6 @@ body { background: #000; color: #fff; }
 #opening .opening__lead.show,#opening .opening__actions.show{opacity:1}
 @media (prefers-reduced-motion:reduce){#opening-title .qi{opacity:1;animation:none}#opening .opening__lead,#opening .opening__actions{opacity:1;transition:none}}
 #contact .contact__title{font-size:clamp(34px,4.6vw,64px);line-height:1;letter-spacing:-.035em}
-.desk-box{margin-left:auto;margin-right:auto}
-.desk-direct{margin-left:auto;margin-right:auto;text-align:center}
 </style>
 <script data-cg-part="motion-gate">
 if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.supports('animation-timeline: view()')) document.documentElement.setAttribute('data-cg-live', '');
@@ -344,11 +319,9 @@ header::after{left:24px;right:24px}
 #contact .contact__line--b{padding-left:0}
 /* ===== Desktop: body content in a centred column (header and footer untouched) ===== */
 @media(min-width:901px){
-#about .l-grid,#compute .l-grid{display:block;max-width:760px;margin-left:auto;margin-right:auto}
-#about .sec-intro,#compute .sec-intro{max-width:none}
+#about .l-grid{display:block;max-width:760px;margin-left:auto;margin-right:auto}
+#about .sec-intro{max-width:none}
 .acc-list{margin-left:auto;margin-right:auto}
-#compute .wtd{max-width:760px;margin-left:auto;margin-right:auto}
-#compute .wtd p{max-width:none}
 #contact>.page-eye,#contact>.contact__title,#contact>.contact-blocks{max-width:980px;margin-left:auto;margin-right:auto}
 #privacy>h2,#disclaimer>h2{max-width:760px;margin-left:auto;margin-right:auto}
 #privacy .rule,#disclaimer .rule,#privacy .legal,#disclaimer .legal{margin-left:auto;margin-right:auto}
@@ -384,7 +357,7 @@ section[data-view]{min-height:100vh;min-height:100lvh}
 @media(max-width:900px){.index{padding-left:24px;padding-right:24px}}
 @media(min-width:901px){.index{padding-left:max(58px,calc((100vw - 1280px)/2 + 58px));padding-right:max(58px,calc((100vw - 1280px)/2 + 58px))}}
 #opening .opening__first{padding-top:29vh;padding-top:29svh}
-#about,#compute,#contact,#privacy,#disclaimer{padding-top:clamp(132px,18vh,200px)}
+#about,#contact,#privacy,#disclaimer{padding-top:clamp(132px,18vh,200px)}
 </style>
 <style data-canyon="mobile-hero">
 /* Mobile hero: title on exactly two lines — "Global technology" / "investor" */
@@ -421,7 +394,6 @@ header::after{left:var(--space-1);right:var(--space-1)}
 /* Menu: the page you are on is white, the other links grey (#a6a6a6) — keyed to the router's body[data-route], so it follows SPA navigation */
 .index__list a{color:#a6a6a6}
 body[data-route="about"] .index__list a[data-route="about"],
-body[data-route="compute"] .index__list a[data-route="compute"],
 body[data-route="contact"] .index__list a[data-route="contact"]{color:#fff}
 @media(hover:hover){.index__list a:hover{color:#fff}}
 /* Desktop: header bar and header hairline on the footer's edges — var(--space-1) is the token the footer itself uses */
@@ -435,13 +407,6 @@ header::after{left:var(--space-1);right:var(--space-1)}
 /* Desktop menu: one column, like mobile — About / Compute / Contact stacked full-width; hairlines between links only (list border-top is 0 and the last link has no border-bottom) */
 @media(min-width:901px){
 .index__list{grid-template-columns:minmax(0,1fr)}
-}
-</style>
-<style data-canyon="compute-hero-center">
-/* Desktop Compute: hero group (eyebrow, title, lead, inquiry box, desk-direct line) vertically centred within the first screen; the section's title-offset padding is replaced by the centred hero zone */
-@media(min-width:901px){
-#compute{padding-top:0}
-.compute-hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center}
 }
 </style>
 <style data-canyon="compute-placement">
@@ -515,50 +480,6 @@ header::after{left:var(--space-1);right:var(--space-1)}
     <section class="acc" data-cg-motion="rise" data-cg-enter="92%">
       <div class="acc-head" role="button" tabindex="0" aria-expanded="false" aria-controls="acc-build"><h3 class="m-text-7">Build</h3><span class="acc-ic"></span></div>
       <div class="acc-body" id="acc-build" inert aria-hidden="true"><p>We partner with a select number of founders to build AI companies that address meaningful market gaps. We take concentrated positions, embed deeply in the business, align ownership with contribution, and stay actively involved until each company is built to last.</p></div>
-    </section>
-  </div>
-</section>
-
-<!-- compute: headline, lead, inquiry box, What We Do, For Buyers / For Sellers -->
-<section id="compute" data-view="compute" data-cg-section="compute" aria-labelledby="compute-title">
-  <div class="compute-hero">
-  <div class="l-grid">
-    <div class="sec-head">
-      <p class="page-eye">Canyon Compute</p>
-      <h2 id="compute-title" class="m-text-3" data-cg-motion="rise" data-cg-enter="92%">Dedicated GPU capacity at fixed rates</h2>
-    </div>
-    <p class="sec-intro m-text" data-cg-motion="rise" data-cg-enter="92%">Canyon arranges dedicated GPU capacity at fixed rates, between institutional buyers and sellers.</p>
-  </div>
-  <div class="desk-box" id="deskBox" data-cg-motion="rise" data-cg-enter="92%">
-    <div class="desk-tabs">
-      <button type="button" class="desk-tab active" data-side="Buy">Buy</button>
-      <button type="button" class="desk-tab" data-side="Sell">Sell</button>
-    </div>
-    <input class="desk-input" id="deskNote" type="text" placeholder="e.g. 512 H100s for 12 months" autocomplete="off" aria-label="Request details">
-    <input class="desk-input" id="deskEmail" type="email" placeholder="Company email" autocomplete="email" aria-label="Company email">
-    <input type="checkbox" name="botcheck" id="deskBot" tabindex="-1" aria-hidden="true" autocomplete="off" style="display:none">
-    <button type="button" class="desk-go" id="deskGo">Request Quote</button>
-    <p class="desk-err" id="deskErr">Something went wrong. Please contact the desk directly below.</p>
-    <div class="desk-done" id="deskDone"><p>Your inquiry has been received. The desk will be in touch shortly.</p></div>
-  </div>
-  <p class="desk-direct"><a href="mailto:desk@canyongm.com?subject=Compute%20Desk%20Inquiry%20%E2%80%94%20Buy%20%2F%20Sell%20GPU%20Capacity">Or contact the desk directly.</a></p>
-  </div>
-
-  <div class="wtd">
-    <h2 class="m-text-7" data-cg-motion="rise" data-cg-enter="92%">What We Do</h2>
-    <p>The desk sources dedicated capacity across H100, H200, B200, and B300 systems, among others, for terms from short-term reservations to multi-year contracts.</p>
-    <p>Requests specify GPU type, cluster size, start date, and term. The desk returns a firm quote in GPU-hours, sourced from data centers, neoclouds, and fleet owners.</p>
-    <p>Canyon arranges the transaction. Capacity and payment settle directly between the counterparties.</p>
-  </div>
-
-  <div class="acc-list">
-    <section class="acc" data-cg-motion="rise" data-cg-enter="92%">
-      <div class="acc-head" role="button" tabindex="0" aria-expanded="false" aria-controls="acc-buyers"><h3 class="m-text-7">For Buyers</h3><span class="acc-ic"></span></div>
-      <div class="acc-body" id="acc-buyers" inert aria-hidden="true"><p>Off-market capacity at fixed prices, contracted directly with the provider through a single desk.</p></div>
-    </section>
-    <section class="acc" data-cg-motion="rise" data-cg-enter="92%">
-      <div class="acc-head" role="button" tabindex="0" aria-expanded="false" aria-controls="acc-sellers"><h3 class="m-text-7">For Sellers</h3><span class="acc-ic"></span></div>
-      <div class="acc-body" id="acc-sellers" inert aria-hidden="true"><p>Place idle or forward capacity with institutional buyers through the desk, without building an internal sales function.</p></div>
     </section>
   </div>
 </section>
@@ -662,10 +583,10 @@ header::after{left:var(--space-1);right:var(--space-1)}
 <script data-canyon="router">
 /* Pages router: clean-URL routing ported from canyongm.com (pathname first, pushState, popstate; hash kept as legacy fallback) + his header/menu behaviour */
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-var views = { home: 'opening', about: 'about', compute: 'compute', contact: 'contact', privacy: 'privacy', disclaimer: 'disclaimer' };
-var titles = { home: 'Canyon Global | Global Technology Investor', about: 'About | Canyon Global', compute: 'Canyon Compute | Canyon Global', contact: 'Contact | Canyon Global', privacy: 'Privacy policy | Canyon Global', disclaimer: 'Disclaimer | Canyon Global' };
-var descriptions = { home: 'Canyon is a global technology investor across buyouts, growth equity, and venture.', about: 'Canyon is a global technology investor across buyouts, growth equity, and venture. We take an owner-operator approach and invest for the long term.', compute: 'Canyon arranges dedicated GPU capacity at fixed rates, between institutional buyers and sellers.', contact: 'For general inquiries, info@canyongm.com. For press and media inquiries, media@canyongm.com.', privacy: 'Privacy notice for Canyon Global: what we collect, why we use it, and the rights you have over your personal information.', disclaimer: 'This website is provided for general information purposes only and does not constitute an offer or investment advice.' };
-var paths = { home: '/', about: '/about', compute: '/compute', contact: '/contact', privacy: '/privacy', disclaimer: '/disclaimer' };
+var views = { home: 'opening', about: 'about', contact: 'contact', privacy: 'privacy', disclaimer: 'disclaimer' };
+var titles = { home: 'Canyon Global | Global Technology Investor', about: 'About | Canyon Global', contact: 'Contact | Canyon Global', privacy: 'Privacy policy | Canyon Global', disclaimer: 'Disclaimer | Canyon Global' };
+var descriptions = { home: 'Canyon is a global technology investor across buyouts, growth equity, and venture.', about: 'Canyon is a global technology investor across buyouts, growth equity, and venture. We take an owner-operator approach and invest for the long term.', contact: 'For general inquiries, info@canyongm.com. For press and media inquiries, media@canyongm.com.', privacy: 'Privacy notice for Canyon Global: what we collect, why we use it, and the rights you have over your personal information.', disclaimer: 'This website is provided for general information purposes only and does not constitute an offer or investment advice.' };
+var paths = { home: '/', about: '/about', contact: '/contact', privacy: '/privacy', disclaimer: '/disclaimer' };
 var burger = document.getElementById('burger'), mmenu = document.getElementById('cgmenu');
 var menuTimer = null;
 var current = null;
@@ -811,43 +732,9 @@ document.addEventListener('animationstart', scan, true);
 
 
 <script data-canyon="accordions">
-/* About + Compute dropdown panels — from canyongm.com */
+/* About dropdown panels — from canyongm.com */
 document.querySelectorAll('.acc-head').forEach(function(hd){function setOpen(s,open){s.classList.toggle('open',open);var head=s.querySelector('.acc-head');var body=s.querySelector('.acc-body');if(head)head.setAttribute('aria-expanded',open?'true':'false');if(body){body.toggleAttribute('inert',!open);body.setAttribute('aria-hidden',open?'false':'true');}}function t(){var s=hd.closest('.acc');var was=s.classList.contains('open');document.querySelectorAll('.acc').forEach(function(a){setOpen(a,false)});if(!was)setOpen(s,true);}hd.addEventListener('click',t);hd.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});});
 </script>
-<script data-canyon="desk">
-/* Compute desk — inquiry box: submits to the site's own endpoint (from canyongm.com) */
-(function(){
-  var box=document.getElementById('deskBox');if(!box)return;
-  var side='Buy';
-  var tabs=box.querySelectorAll('.desk-tab');
-  tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.classList.remove('active')});t.classList.add('active');side=t.getAttribute('data-side');});});
-  var goBtn=document.getElementById('deskGo');
-  var errEl=document.getElementById('deskErr');
-  function fail(msg){goBtn.disabled=false;goBtn.textContent='Request Quote';errEl.textContent=msg;errEl.style.display='block';}
-  function go(){
-    if(document.getElementById('deskBot').checked)return;
-    var note=document.getElementById('deskNote').value.trim();
-    var email=document.getElementById('deskEmail').value.trim();
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){fail('Please add your company email.');return;} var domain=email.slice(email.lastIndexOf('@')+1).toLowerCase(); var freeDomains=['gmail.com','googlemail.com','yahoo.com','yahoo.co.uk','hotmail.com','hotmail.co.uk','outlook.com','live.com','msn.com','icloud.com','me.com','mac.com','aol.com','protonmail.com','proton.me','pm.me','gmx.com','gmx.net','mail.com','email.com','yandex.com','yandex.ru','zoho.com','zohomail.com','fastmail.com','tutanota.com','tuta.com','hushmail.com','mail.ru','bk.ru','inbox.ru','list.ru','qq.com','163.com','126.com','sina.com','rediffmail.com','web.de','naver.com','daum.net','hanmail.net','seznam.cz','wp.pl','o2.pl','interia.pl','rambler.ru','ya.ru','ukr.net']; if(freeDomains.indexOf(domain)>-1){fail('Please use your company email.');return;}
-    goBtn.disabled=true;goBtn.textContent='Sending…';errEl.style.display='none';
-    fetch('/api/inquiry',{
-      method:'POST',
-      headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({side:side,note:note,email:email,botcheck:false})
-    }).then(function(r){if(!r.ok)throw new Error('send failed');return r.json();}).then(function(){
-      box.querySelector('.desk-tabs').style.display='none';
-      document.getElementById('deskNote').style.display='none';
-      document.getElementById('deskEmail').style.display='none';
-      goBtn.style.display='none';
-      document.getElementById('deskDone').style.display='block';
-    }).catch(function(){fail('Something went wrong. Please contact the desk directly below.');});
-  }
-  goBtn.addEventListener('click',go);
-  [document.getElementById('deskNote'),document.getElementById('deskEmail')].forEach(function(el){el.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go();}});});
-})();
-</script>
-
-
 <script data-canyon="hero">
 /* Home hero: word-by-word qfade + timed subtitle/button reveal, from canyongm.com */
 (function(){
