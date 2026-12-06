@@ -197,7 +197,7 @@ body { background: #000; color: #fff; }
 .m-btn { background: #fff; color: #000; }
 .m-btn::before, .m-btn::after { background: #a6a6a6; }
 
-.footer-mark { display: block; height: 11px; width: auto; margin-top: 38px; }
+.footer-mark { display: block; height: 11px; width: auto; margin-top: 38px; margin-bottom: 30px; }
 #opening .opening__first { margin-top: 0; }
 #opening .opening__ground { background: #000; }
 #opening .opening__lead { color: #a6a6a6; }
@@ -260,11 +260,10 @@ body { background: #000; color: #fff; }
 .legal p { font-size: 16px; line-height: 1.7; color: #D9D9D9; margin-bottom: 20px; }
 .legal h3 { font-family: var(--font-1); font-size: 17px; font-weight: 500; color: #fff; margin: 40px 0 14px; }
 .legal .eff { color: #a6a6a6; }
-.legal a { color: #D9D9D9; }
+.legal a { color: #D9D9D9; text-decoration: underline; text-decoration-color: rgba(255,255,255,.45); text-underline-offset: 5px; }
+.legal a:hover { text-decoration-color: #fff; }
 #footer { background: #000; color: #fff; padding-top: 0; }
 #footer .fline { height: 1px; background: rgba(255,255,255,.12); }
-.ftag { font-size: 15px; color: #a6a6a6; margin: 20px 0 30px; }
-@media (min-width: 768px) {.ftag { font-size: 18px; }}
 #footer .footer__cols { border-top: 0; margin-top: 0; padding-top: 0; }
 .fcol-h { font-size: 15px; font-weight: 500; color: #fff; }
 @media (min-width: 768px) {.fcol-h { font-size: 18px; }}
@@ -473,13 +472,18 @@ header::after{left:var(--space-1);right:var(--space-1)}
 #footer .footer__solo a:hover{color:#fff}
 </style>
 <style data-canyon="header-fix">header{transition:transform .55s cubic-bezier(.22,1,.36,1),background-color .12s ease}header::after{transition:opacity .12s ease}</style>
+<style data-canyon="a11y">
+.skip-link{position:absolute;left:var(--space-1);top:0;z-index:10002;transform:translateY(-120%);background:#fff;color:#000;padding:12px 16px;font-size:15px;font-weight:500;text-decoration:none}
+.skip-link:focus{transform:none}
+</style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <!-- header and menu -->
 <header>
   <div class="hbar">
     <a href="/" data-route="home" class="logo"><svg viewBox="67 -699 11390 711" role="img" aria-label="Canyon Global"><path fill="#fff" fill-rule="evenodd" d="M488 12Q349 12 255 -28.5Q161 -69 114 -148.5Q67 -228 67 -344Q67 -514 175 -606.5Q283 -699 487 -699Q603 -699 691.5 -666Q780 -633 829.5 -571Q879 -509 879 -421H730Q730 -471 699 -504.5Q668 -538 613 -555Q558 -572 484 -572Q404 -572 345.5 -546.5Q287 -521 255 -473Q223 -425 223 -357V-332Q223 -263 255 -214.5Q287 -166 346 -140.5Q405 -115 485 -115Q562 -115 617.5 -131.5Q673 -148 703.5 -181.5Q734 -215 734 -264H880Q880 -178 831 -116Q782 -54 694 -21Q606 12 488 12ZM990 0 1334 -687H1506L1850 0H1683L1618 -133H1211L1146 0ZM1271 -256H1558L1478 -424Q1473 -435 1463.5 -456.5Q1454 -478 1444.5 -500.5Q1435 -523 1427.5 -539.5Q1420 -556 1419 -557H1411Q1402 -537 1390.5 -511Q1379 -485 1368.5 -461Q1358 -437 1351 -423ZM1991 0V-687H2134L2510 -326Q2523 -315 2541 -296Q2559 -277 2578.5 -257Q2598 -237 2612 -221H2620Q2619 -243 2617.5 -274.5Q2616 -306 2616 -326V-687H2762V0H2622L2245 -365Q2218 -391 2188.5 -422.5Q2159 -454 2141 -473H2134Q2135 -460 2136 -427.5Q2137 -395 2137 -353V0ZM3233 0V-278L2897 -687H3080L3308 -400H3318L3549 -687H3722L3385 -278V0ZM4269 12Q4132 12 4033 -29.5Q3934 -71 3880.5 -150.5Q3827 -230 3827 -344Q3827 -458 3880.5 -537Q3934 -616 4033 -657.5Q4132 -699 4269 -699Q4406 -699 4505 -657.5Q4604 -616 4657.5 -537Q4711 -458 4711 -344Q4711 -230 4657.5 -150.5Q4604 -71 4505 -29.5Q4406 12 4269 12ZM4269 -115Q4331 -115 4383 -129Q4435 -143 4473.5 -170Q4512 -197 4533.5 -238Q4555 -279 4555 -333V-356Q4555 -410 4533.5 -450.5Q4512 -491 4473.5 -518Q4435 -545 4383 -558.5Q4331 -572 4269 -572Q4207 -572 4155 -558.5Q4103 -545 4064.5 -518Q4026 -491 4005 -450.5Q3984 -410 3984 -356V-333Q3984 -279 4005 -238Q4026 -197 4064.5 -170Q4103 -143 4155 -129Q4207 -115 4269 -115ZM4895 0V-687H5038L5414 -326Q5427 -315 5445 -296Q5463 -277 5482.5 -257Q5502 -237 5516 -221H5524Q5523 -243 5521.5 -274.5Q5520 -306 5520 -326V-687H5666V0H5526L5149 -365Q5122 -391 5092.5 -422.5Q5063 -454 5045 -473H5038Q5039 -460 5040 -427.5Q5041 -395 5041 -353V0ZM6606 12Q6398 12 6294 -76Q6190 -164 6190 -343Q6190 -460 6243 -539.5Q6296 -619 6396.5 -659Q6497 -699 6637 -699Q6728 -699 6803 -683.5Q6878 -668 6932.5 -636.5Q6987 -605 7016.5 -557Q7046 -509 7046 -444H6898Q6898 -480 6877 -505Q6856 -530 6820 -544.5Q6784 -559 6738.5 -565.5Q6693 -572 6643 -572Q6579 -572 6524.5 -559.5Q6470 -547 6430 -520.5Q6390 -494 6368 -453Q6346 -412 6346 -356V-332Q6346 -254 6380 -206.5Q6414 -159 6476.5 -137Q6539 -115 6624 -115Q6718 -115 6778.5 -132Q6839 -149 6868.5 -181Q6898 -213 6898 -256V-264H6620V-384H7047V0H6953L6937 -90Q6900 -54 6848.5 -31.5Q6797 -9 6735.5 1.5Q6674 12 6606 12ZM7253 0V-687H7405V-134H7841V0ZM8400 12Q8263 12 8164 -29.5Q8065 -71 8011.5 -150.5Q7958 -230 7958 -344Q7958 -458 8011.5 -537Q8065 -616 8164 -657.5Q8263 -699 8400 -699Q8537 -699 8636 -657.5Q8735 -616 8788.5 -537Q8842 -458 8842 -344Q8842 -230 8788.5 -150.5Q8735 -71 8636 -29.5Q8537 12 8400 12ZM8400 -115Q8462 -115 8514 -129Q8566 -143 8604.5 -170Q8643 -197 8664.5 -238Q8686 -279 8686 -333V-356Q8686 -410 8664.5 -450.5Q8643 -491 8604.5 -518Q8566 -545 8514 -558.5Q8462 -572 8400 -572Q8338 -572 8286 -558.5Q8234 -545 8195.5 -518Q8157 -491 8136 -450.5Q8115 -410 8115 -356V-333Q8115 -279 8136 -238Q8157 -197 8195.5 -170Q8234 -143 8286 -129Q8338 -115 8400 -115ZM9026 0V-687H9557Q9612 -687 9655.5 -665.5Q9699 -644 9724 -606Q9749 -568 9749 -517Q9749 -478 9734 -446Q9719 -414 9693.5 -392.5Q9668 -371 9636 -360V-356Q9674 -348 9704 -325.5Q9734 -303 9751 -268.5Q9768 -234 9768 -189Q9768 -125 9739.5 -83Q9711 -41 9663.5 -20.5Q9616 0 9557 0ZM9178 -127H9526Q9564 -127 9588 -146Q9612 -165 9612 -206Q9612 -230 9602 -248.5Q9592 -267 9572 -277Q9552 -287 9520 -287H9178ZM9178 -411H9508Q9536 -411 9555 -420.5Q9574 -430 9584 -447Q9594 -464 9594 -484Q9594 -522 9572 -541Q9550 -560 9514 -560H9178ZM9868 0 10212 -687H10384L10728 0H10561L10496 -133H10089L10024 0ZM10149 -256H10436L10356 -424Q10351 -435 10341.5 -456.5Q10332 -478 10322.5 -500.5Q10313 -523 10305.5 -539.5Q10298 -556 10297 -557H10289Q10280 -537 10268.5 -511Q10257 -485 10246.5 -461Q10236 -437 10229 -423ZM10869 0V-687H11021V-134H11457V0Z"/></svg></a>
-    <button id="burger" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()"><i></i><i></i></button>
+    <button id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="cgmenu" onclick="toggleMenu()"><i></i><i></i></button>
   </div>
 </header>
 <div class="index" id="cgmenu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
@@ -519,16 +523,16 @@ header::after{left:var(--space-1);right:var(--space-1)}
   </div>
   <div class="acc-list">
     <section class="acc" data-cg-motion="rise" data-cg-enter="92%">
-      <div class="acc-head" role="button" tabindex="0" aria-expanded="false"><h3 class="m-text-7">Invest</h3><span class="acc-ic"></span></div>
-      <div class="acc-body"><p>We invest in technology companies globally, at any stage. We provide capital, operational support, and access to our extensive network to drive value creation. We put that network behind every company we back.</p></div>
+      <div class="acc-head" role="button" tabindex="0" aria-expanded="false" aria-controls="acc-invest"><h3 class="m-text-7">Invest</h3><span class="acc-ic"></span></div>
+      <div class="acc-body" id="acc-invest" inert aria-hidden="true"><p>We invest in technology companies globally, at any stage. We provide capital, operational support, and access to our extensive network to drive value creation.</p></div>
     </section>
     <section class="acc" data-cg-motion="rise" data-cg-enter="92%">
-      <div class="acc-head" role="button" tabindex="0" aria-expanded="false"><h3 class="m-text-7">Acquire and Transform</h3><span class="acc-ic"></span></div>
-      <div class="acc-body"><p>We acquire software, consumer technology, and technology-enabled businesses and hold them for the long term. We use AI to transform these companies and expand their margins, restructuring them around talent, technology, and data. Across our portfolio, this has produced revenue growth, cost reductions, and higher earnings. Our companies serve enterprise and government clients globally.</p></div>
+      <div class="acc-head" role="button" tabindex="0" aria-expanded="false" aria-controls="acc-acquire"><h3 class="m-text-7">Acquire and Transform</h3><span class="acc-ic"></span></div>
+      <div class="acc-body" id="acc-acquire" inert aria-hidden="true"><p>We acquire software, consumer technology, and technology-enabled businesses and hold them for the long term. We use AI to transform these companies and expand their margins, restructuring them around talent, technology, and data.</p></div>
     </section>
     <section class="acc" data-cg-motion="rise" data-cg-enter="92%">
-      <div class="acc-head" role="button" tabindex="0" aria-expanded="false"><h3 class="m-text-7">Build</h3><span class="acc-ic"></span></div>
-      <div class="acc-body"><p>We partner with a select number of founders to build AI companies that address meaningful market gaps. We take concentrated positions, embed deeply in the business, align ownership with contribution, and stay actively involved until each company is built to last.</p></div>
+      <div class="acc-head" role="button" tabindex="0" aria-expanded="false" aria-controls="acc-build"><h3 class="m-text-7">Build</h3><span class="acc-ic"></span></div>
+      <div class="acc-body" id="acc-build" inert aria-hidden="true"><p>We partner with a select number of founders to build AI companies that address meaningful market gaps. We take concentrated positions, embed deeply in the business, align ownership with contribution, and stay actively involved until each company is built to last.</p></div>
     </section>
   </div>
 </section>
@@ -550,7 +554,7 @@ header::after{left:var(--space-1);right:var(--space-1)}
     </div>
     <input class="desk-input" id="deskNote" type="text" placeholder="e.g. 512 H100s for 12 months" autocomplete="off" aria-label="Request details">
     <input class="desk-input" id="deskEmail" type="email" placeholder="Company email" autocomplete="email" aria-label="Company email">
-    <input type="checkbox" name="botcheck" id="deskBot" style="display:none">
+    <input type="checkbox" name="botcheck" id="deskBot" tabindex="-1" aria-hidden="true" autocomplete="off" style="display:none">
     <button type="button" class="desk-go" id="deskGo">Request Quote</button>
     <p class="desk-err" id="deskErr">Something went wrong. Please contact the desk directly below.</p>
     <div class="desk-done" id="deskDone"><p>Your inquiry has been received. The desk will be in touch shortly.</p></div>
@@ -572,12 +576,12 @@ header::after{left:var(--space-1);right:var(--space-1)}
 
   <div class="acc-list">
     <section class="acc" data-cg-motion="rise" data-cg-enter="92%">
-      <div class="acc-head" role="button" tabindex="0" aria-expanded="false"><h3 class="m-text-7">For Buyers</h3><span class="acc-ic"></span></div>
-      <div class="acc-body"><p>Off-market capacity at fixed prices, contracted directly with the provider through a single desk.</p></div>
+      <div class="acc-head" role="button" tabindex="0" aria-expanded="false" aria-controls="acc-buyers"><h3 class="m-text-7">For Buyers</h3><span class="acc-ic"></span></div>
+      <div class="acc-body" id="acc-buyers" inert aria-hidden="true"><p>Off-market capacity at fixed prices, contracted directly with the provider through a single desk.</p></div>
     </section>
     <section class="acc" data-cg-motion="rise" data-cg-enter="92%">
-      <div class="acc-head" role="button" tabindex="0" aria-expanded="false"><h3 class="m-text-7">For Sellers</h3><span class="acc-ic"></span></div>
-      <div class="acc-body"><p>Place idle or forward capacity with institutional buyers through the desk, without building an internal sales function.</p></div>
+      <div class="acc-head" role="button" tabindex="0" aria-expanded="false" aria-controls="acc-sellers"><h3 class="m-text-7">For Sellers</h3><span class="acc-ic"></span></div>
+      <div class="acc-body" id="acc-sellers" inert aria-hidden="true"><p>Place idle or forward capacity with institutional buyers through the desk, without building an internal sales function.</p></div>
     </section>
   </div>
 </section>
@@ -605,7 +609,7 @@ header::after{left:var(--space-1);right:var(--space-1)}
   <h2 id="privacy-title" class="m-text-3">Privacy policy</h2>
   <div class="rule"></div>
   <div class="legal">
-    <p class="eff">Effective Date: November 2026</p>
+    <p class="eff">Effective Date: December 2026</p>
     <p>This Privacy Notice is issued by Canyon Global (“Canyon”, “we”, “us”). We are the data controller of the personal information described below.</p>
     <h3>Information We Collect</h3>
     <p>We collect only the information you voluntarily provide to us. When you contact us by sending an email to one of the addresses listed on our website, we collect the personal information you choose to provide. This typically includes your name, email address, and any information contained in your message or attachments.</p>
@@ -626,13 +630,18 @@ header::after{left:var(--space-1);right:var(--space-1)}
     <h3>Data Security</h3>
     <p>We have implemented and maintained reasonable administrative, technical, and physical safeguards designed to protect the personal information we collect from unauthorized access, use, or disclosure.</p>
     <h3>Your Data Rights</h3>
-    <p>Depending on where you live — including California, the United Kingdom, the United Arab Emirates, and Hong Kong — you may have rights regarding your personal information, which may include the right to access, correct, or delete your information, to restrict or object to its processing, and to data portability. To exercise any of these rights, please contact us using the information provided in the “Contact Information” section. We will respond to your request in accordance with applicable law.</p>
+    <p>Depending on where you live — including California and the United Kingdom — you may have rights regarding your personal information, which may include the right to access, correct, or delete your information, to restrict or object to its processing, and to data portability. To exercise any of these rights, please contact us using the information provided in the “Contact Information” section. We will respond to your request in accordance with applicable law.</p>
     <p>Please note that we may be unable to delete information that is necessary for us to comply with our legal or regulatory obligations, to complete a transaction for which the information was collected, or for other exceptions permitted by law.</p>
-    <p>If you are in the United Kingdom, you also have the right to lodge a complaint with the Information Commissioner’s Office (ICO).</p>
+    <h3>United Kingdom</h3>
+    <p>If you are in the United Kingdom, the UK General Data Protection Regulation (UK GDPR) applies to our processing of your personal information.</p>
+    <p>Lawful basis: We process personal information where it is necessary for our legitimate interests in responding to communications addressed to us and in operating this website, and where we need to comply with a legal obligation.</p>
+    <p>Your rights: You have the right to access, correct, or delete your personal information, to restrict or object to its processing, and to data portability. To exercise these rights, contact us using the information in the “Contact Information” section.</p>
+    <p>Complaints: You have the right to lodge a complaint with the Information Commissioner’s Office (ICO).</p>
+    <p>International transfers: Where we transfer your personal information outside the United Kingdom, we do so only where UK GDPR allows it, including where the destination is covered by UK adequacy regulations or where appropriate safeguards are in place.</p>
     <h3>Cookies</h3>
     <p>Our website does not use cookies.</p>
     <h3>Changes to This Privacy Policy</h3>
-    <p>We may update this Privacy Policy from time to time. Any changes will be effective when we post the revised policy on this website. We encourage you to review this Privacy Policy periodically, and the “Last Updated” date at the top of this page will indicate when it was last revised.</p>
+    <p>We may update this Privacy Policy from time to time. Any changes will be effective when we post the revised policy on this website. We encourage you to review this Privacy Policy periodically, and the “Effective Date” at the top of this page will indicate when it was last revised.</p>
     <h3>Contact Information</h3>
     <p>If you have any questions about this Privacy Policy or wish to exercise your data rights, please contact us at <a href="mailto:privacy@canyongm.com">privacy@canyongm.com</a>.</p>
   </div>
@@ -652,7 +661,6 @@ header::after{left:var(--space-1);right:var(--space-1)}
 <footer id="footer" data-cg-section="footer">
   <div class="fline"></div>
   <svg class="footer-mark" viewBox="67 -699 11390 711" role="img" aria-label="Canyon Global"><path fill="#fff" fill-rule="evenodd" d="M488 12Q349 12 255 -28.5Q161 -69 114 -148.5Q67 -228 67 -344Q67 -514 175 -606.5Q283 -699 487 -699Q603 -699 691.5 -666Q780 -633 829.5 -571Q879 -509 879 -421H730Q730 -471 699 -504.5Q668 -538 613 -555Q558 -572 484 -572Q404 -572 345.5 -546.5Q287 -521 255 -473Q223 -425 223 -357V-332Q223 -263 255 -214.5Q287 -166 346 -140.5Q405 -115 485 -115Q562 -115 617.5 -131.5Q673 -148 703.5 -181.5Q734 -215 734 -264H880Q880 -178 831 -116Q782 -54 694 -21Q606 12 488 12ZM990 0 1334 -687H1506L1850 0H1683L1618 -133H1211L1146 0ZM1271 -256H1558L1478 -424Q1473 -435 1463.5 -456.5Q1454 -478 1444.5 -500.5Q1435 -523 1427.5 -539.5Q1420 -556 1419 -557H1411Q1402 -537 1390.5 -511Q1379 -485 1368.5 -461Q1358 -437 1351 -423ZM1991 0V-687H2134L2510 -326Q2523 -315 2541 -296Q2559 -277 2578.5 -257Q2598 -237 2612 -221H2620Q2619 -243 2617.5 -274.5Q2616 -306 2616 -326V-687H2762V0H2622L2245 -365Q2218 -391 2188.5 -422.5Q2159 -454 2141 -473H2134Q2135 -460 2136 -427.5Q2137 -395 2137 -353V0ZM3233 0V-278L2897 -687H3080L3308 -400H3318L3549 -687H3722L3385 -278V0ZM4269 12Q4132 12 4033 -29.5Q3934 -71 3880.5 -150.5Q3827 -230 3827 -344Q3827 -458 3880.5 -537Q3934 -616 4033 -657.5Q4132 -699 4269 -699Q4406 -699 4505 -657.5Q4604 -616 4657.5 -537Q4711 -458 4711 -344Q4711 -230 4657.5 -150.5Q4604 -71 4505 -29.5Q4406 12 4269 12ZM4269 -115Q4331 -115 4383 -129Q4435 -143 4473.5 -170Q4512 -197 4533.5 -238Q4555 -279 4555 -333V-356Q4555 -410 4533.5 -450.5Q4512 -491 4473.5 -518Q4435 -545 4383 -558.5Q4331 -572 4269 -572Q4207 -572 4155 -558.5Q4103 -545 4064.5 -518Q4026 -491 4005 -450.5Q3984 -410 3984 -356V-333Q3984 -279 4005 -238Q4026 -197 4064.5 -170Q4103 -143 4155 -129Q4207 -115 4269 -115ZM4895 0V-687H5038L5414 -326Q5427 -315 5445 -296Q5463 -277 5482.5 -257Q5502 -237 5516 -221H5524Q5523 -243 5521.5 -274.5Q5520 -306 5520 -326V-687H5666V0H5526L5149 -365Q5122 -391 5092.5 -422.5Q5063 -454 5045 -473H5038Q5039 -460 5040 -427.5Q5041 -395 5041 -353V0ZM6606 12Q6398 12 6294 -76Q6190 -164 6190 -343Q6190 -460 6243 -539.5Q6296 -619 6396.5 -659Q6497 -699 6637 -699Q6728 -699 6803 -683.5Q6878 -668 6932.5 -636.5Q6987 -605 7016.5 -557Q7046 -509 7046 -444H6898Q6898 -480 6877 -505Q6856 -530 6820 -544.5Q6784 -559 6738.5 -565.5Q6693 -572 6643 -572Q6579 -572 6524.5 -559.5Q6470 -547 6430 -520.5Q6390 -494 6368 -453Q6346 -412 6346 -356V-332Q6346 -254 6380 -206.5Q6414 -159 6476.5 -137Q6539 -115 6624 -115Q6718 -115 6778.5 -132Q6839 -149 6868.5 -181Q6898 -213 6898 -256V-264H6620V-384H7047V0H6953L6937 -90Q6900 -54 6848.5 -31.5Q6797 -9 6735.5 1.5Q6674 12 6606 12ZM7253 0V-687H7405V-134H7841V0ZM8400 12Q8263 12 8164 -29.5Q8065 -71 8011.5 -150.5Q7958 -230 7958 -344Q7958 -458 8011.5 -537Q8065 -616 8164 -657.5Q8263 -699 8400 -699Q8537 -699 8636 -657.5Q8735 -616 8788.5 -537Q8842 -458 8842 -344Q8842 -230 8788.5 -150.5Q8735 -71 8636 -29.5Q8537 12 8400 12ZM8400 -115Q8462 -115 8514 -129Q8566 -143 8604.5 -170Q8643 -197 8664.5 -238Q8686 -279 8686 -333V-356Q8686 -410 8664.5 -450.5Q8643 -491 8604.5 -518Q8566 -545 8514 -558.5Q8462 -572 8400 -572Q8338 -572 8286 -558.5Q8234 -545 8195.5 -518Q8157 -491 8136 -450.5Q8115 -410 8115 -356V-333Q8115 -279 8136 -238Q8157 -197 8195.5 -170Q8234 -143 8286 -129Q8338 -115 8400 -115ZM9026 0V-687H9557Q9612 -687 9655.5 -665.5Q9699 -644 9724 -606Q9749 -568 9749 -517Q9749 -478 9734 -446Q9719 -414 9693.5 -392.5Q9668 -371 9636 -360V-356Q9674 -348 9704 -325.5Q9734 -303 9751 -268.5Q9768 -234 9768 -189Q9768 -125 9739.5 -83Q9711 -41 9663.5 -20.5Q9616 0 9557 0ZM9178 -127H9526Q9564 -127 9588 -146Q9612 -165 9612 -206Q9612 -230 9602 -248.5Q9592 -267 9572 -277Q9552 -287 9520 -287H9178ZM9178 -411H9508Q9536 -411 9555 -420.5Q9574 -430 9584 -447Q9594 -464 9594 -484Q9594 -522 9572 -541Q9550 -560 9514 -560H9178ZM9868 0 10212 -687H10384L10728 0H10561L10496 -133H10089L10024 0ZM10149 -256H10436L10356 -424Q10351 -435 10341.5 -456.5Q10332 -478 10322.5 -500.5Q10313 -523 10305.5 -539.5Q10298 -556 10297 -557H10289Q10280 -537 10268.5 -511Q10257 -485 10246.5 -461Q10236 -437 10229 -423ZM10869 0V-687H11021V-134H11457V0Z"/></svg>
-  <p class="ftag">Canyon is a global technology investor across buyouts, growth equity, and venture.</p>
   <div class="footer__cols l-grid">
     <div class="footer__col">
       <p class="fcol-h">Firm</p>
@@ -679,12 +687,15 @@ header::after{left:var(--space-1);right:var(--space-1)}
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 var views = { home: 'opening', about: 'about', compute: 'compute', contact: 'contact', privacy: 'privacy', disclaimer: 'disclaimer' };
 var titles = { home: 'Canyon Global | Global Technology Investor', about: 'About | Canyon Global', compute: 'Canyon Compute | Canyon Global', contact: 'Contact | Canyon Global', privacy: 'Privacy policy | Canyon Global', disclaimer: 'Disclaimer | Canyon Global' };
+var descriptions = { home: 'Canyon is a global technology investor across buyouts, growth equity, and venture.', about: 'Canyon is a global technology investor across buyouts, growth equity, and venture. We take an owner-operator approach and invest for the long term.', compute: 'Canyon arranges dedicated GPU capacity at fixed rates, between institutional buyers and sellers.', contact: 'For general inquiries, info@canyongm.com. For press and media inquiries, media@canyongm.com.', privacy: 'Privacy notice for Canyon Global: what we collect, why we use it, and the rights you have over your personal information.', disclaimer: 'This website is provided for general information purposes only and does not constitute an offer or investment advice.' };
 var paths = { home: '/', about: '/about', compute: '/compute', contact: '/contact', privacy: '/privacy', disclaimer: '/disclaimer' };
 var burger = document.getElementById('burger'), mmenu = document.getElementById('cgmenu');
 var menuTimer = null;
 var current = null;
-function toggleMenu(){var open=mmenu.classList.toggle('open');burger.classList.toggle('x',open);burger.setAttribute('aria-expanded',open?'true':'false');if(open){clearTimeout(menuTimer);document.body.classList.add('menu-open');document.body.style.overflow='hidden';mmenu.setAttribute('aria-hidden','false');}else{closeMenu();}}
-function closeMenu(){mmenu.classList.remove('open');burger.classList.remove('x');burger.setAttribute('aria-expanded','false');mmenu.setAttribute('aria-hidden','true');clearTimeout(menuTimer);menuTimer=setTimeout(function(){document.body.classList.remove('menu-open');document.body.style.overflow='';},560);}
+function setPageInert(on){['main','footer'].forEach(function(id){var el=document.getElementById(id);if(el)el.toggleAttribute('inert',on);});}
+function toggleMenu(){var open=mmenu.classList.toggle('open');burger.classList.toggle('x',open);burger.setAttribute('aria-expanded',open?'true':'false');if(open){clearTimeout(menuTimer);document.body.classList.add('menu-open');document.body.style.overflow='hidden';mmenu.setAttribute('aria-hidden','false');setPageInert(true);var first=mmenu.querySelector('a');if(first)first.focus();}else{closeMenu();}}
+function closeMenu(){var inside=mmenu.contains(document.activeElement);mmenu.classList.remove('open');burger.classList.remove('x');burger.setAttribute('aria-expanded','false');mmenu.setAttribute('aria-hidden','true');setPageInert(false);if(inside)burger.focus();clearTimeout(menuTimer);menuTimer=setTimeout(function(){document.body.classList.remove('menu-open');document.body.style.overflow='';},560);}
+mmenu.addEventListener('keydown',function(e){if(e.key!=='Tab'||!mmenu.classList.contains('open'))return;var items=[burger].concat([].slice.call(mmenu.querySelectorAll('a')));var i=items.indexOf(document.activeElement);if(i<0)return;e.preventDefault();var next=e.shiftKey?items[(i-1+items.length)%items.length]:items[(i+1)%items.length];next.focus();});
 function routeFromLocation(){var seg=(location.pathname||'/').split('/').filter(Boolean).pop()||'';if(seg==='index.html'||seg==='preview-ashlar.html')seg='';if(views[seg])return seg;var h=(location.hash||'').replace(/^#\/?/,'');if(h==='opening')h='home';if(views[h])return h;return 'home';}
 function show(n){
   if(!views[n])n='home';
@@ -692,6 +703,15 @@ function show(n){
   Object.keys(views).forEach(function(k){var el=document.getElementById(views[k]);if(el)el.classList.toggle('active',k===n);});
   document.body.setAttribute('data-route',n);
   document.title=titles[n];
+  var desc=descriptions[n]||descriptions.home;
+  var md=document.querySelector('meta[name="description"]');
+  if(md)md.setAttribute('content',desc);
+  var url='https://www.canyongm.com'+(paths[n]==='/'?'/':paths[n]);
+  var canon=document.querySelector('link[rel="canonical"]');
+  if(canon)canon.setAttribute('href',url);
+  var og={ 'og:title':titles[n], 'og:description':desc, 'og:url':url, 'twitter:title':titles[n], 'twitter:description':desc };
+  Object.keys(og).forEach(function(k){var el=document.querySelector('meta[property="'+k+'"]')||document.querySelector('meta[name="'+k+'"]');if(el)el.setAttribute('content',og[k]);});
+  document.querySelectorAll('a[data-route]').forEach(function(a){if(a.getAttribute('data-route')===n)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   current=n;
   if(location.hash){try{history.replaceState(null,'',paths[n]);}catch(e){}}
   clearTimeout(menuTimer);document.body.classList.remove('menu-open');document.body.style.overflow='';void document.body.offsetWidth;
@@ -815,7 +835,7 @@ document.addEventListener('animationstart', scan, true);
 
 <script data-canyon="accordions">
 /* About + Compute dropdown panels — from canyongm.com */
-document.querySelectorAll('.acc-head').forEach(function(hd){function t(){var s=hd.closest('.acc');var was=s.classList.contains('open');document.querySelectorAll('.acc.open').forEach(function(a){a.classList.remove('open');a.querySelector('.acc-head').setAttribute('aria-expanded','false')});if(!was){s.classList.add('open');hd.setAttribute('aria-expanded','true')}}hd.addEventListener('click',t);hd.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})});
+document.querySelectorAll('.acc-head').forEach(function(hd){function setOpen(s,open){s.classList.toggle('open',open);var head=s.querySelector('.acc-head');var body=s.querySelector('.acc-body');if(head)head.setAttribute('aria-expanded',open?'true':'false');if(body){body.toggleAttribute('inert',!open);body.setAttribute('aria-hidden',open?'false':'true');}}function t(){var s=hd.closest('.acc');var was=s.classList.contains('open');document.querySelectorAll('.acc').forEach(function(a){setOpen(a,false)});if(!was)setOpen(s,true);}hd.addEventListener('click',t);hd.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}});});
 </script>
 <script data-canyon="desk">
 /* Compute desk — inquiry box: submits to the site's own endpoint (from canyongm.com) */
