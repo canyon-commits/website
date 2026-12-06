@@ -6,6 +6,7 @@
 <title>Page not found | Canyon Global</title>
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 @font-face{font-family:"Host Grotesk";src:url("/hostgrotesk-latin.woff2") format("woff2");font-weight:300 800;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:"Host Grotesk";src:url("/hostgrotesk-latinext.woff2") format("woff2");font-weight:300 800;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{--space-1:clamp(16px,2.5vw,32px);--space-2:clamp(96px,15vh,168px);--space-3:clamp(12px,1.6vw,24px)}
@@ -66,9 +67,7 @@ h1{font-size:clamp(34px,4.6vw,64px);font-weight:400;line-height:1;letter-spacing
 /* ===== Footer (same as index.html) ===== */
 #footer{padding:0 var(--space-1) 28px;background:#000;color:#fff}
 #footer .fline{height:1px;background:rgba(255,255,255,.12)}
-.footer-mark{display:block;height:11px;width:auto;margin-top:38px}
-.ftag{font-size:15px;color:#a6a6a6;margin:20px 0 30px}
-@media(min-width:768px){.ftag{font-size:18px}}
+.footer-mark{display:block;height:11px;width:auto;margin-top:38px;margin-bottom:30px}
 #footer .footer__col + .footer__col{margin-top:24px}
 .fcol-h{font-size:15px;font-weight:500;color:#EDEDED;margin:0 0 24px}
 @media(min-width:768px){.fcol-h{font-size:18px}}
@@ -94,12 +93,14 @@ h1{font-size:clamp(34px,4.6vw,64px);font-weight:400;line-height:1;letter-spacing
 #footer .footer__solo a:hover{color:#fff}
 </style>
 <style data-canyon="header-fix">header{transition:transform .55s cubic-bezier(.22,1,.36,1),background-color .12s ease}header::after{transition:opacity .12s ease}</style>
+<style data-canyon="a11y">.skip-link{position:absolute;left:var(--space-1);top:0;z-index:10002;transform:translateY(-120%);background:#fff;color:#000;padding:12px 16px;font-size:15px;font-weight:500;text-decoration:none}.skip-link:focus{transform:none}</style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header>
   <div class="hbar">
     <a href="/" class="logo"><img src="/canyon-global-oneline.svg" alt="Canyon Global"></a>
-    <button id="burger" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()"><i></i><i></i></button>
+    <button id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="cgmenu" onclick="toggleMenu()"><i></i><i></i></button>
   </div>
 </header>
 <div class="index" id="cgmenu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
@@ -110,7 +111,7 @@ h1{font-size:clamp(34px,4.6vw,64px);font-weight:400;line-height:1;letter-spacing
     <li class="cg-solo"><a href="https://compute.canyongm.com"><span class="m-text-3">Canyon Compute</span></a></li>
   </ol>
 </div>
-<main>
+<main id="main">
   <div class="col">
     <h1>Page not found</h1>
     <p class="nf-line">The page you are looking for does not exist.</p>
@@ -120,7 +121,6 @@ h1{font-size:clamp(34px,4.6vw,64px);font-weight:400;line-height:1;letter-spacing
 <footer id="footer">
   <div class="fline"></div>
   <img class="footer-mark" src="/canyon-global-oneline.svg" alt="Canyon Global">
-  <p class="ftag">Canyon is a global technology investor across buyouts, growth equity, and venture.</p>
   <div class="footer__cols">
     <div class="footer__col">
       <p class="fcol-h">Firm</p>
@@ -144,8 +144,9 @@ h1{font-size:clamp(34px,4.6vw,64px);font-weight:400;line-height:1;letter-spacing
 <script>
 var burger = document.getElementById('burger'), mmenu = document.getElementById('cgmenu');
 var menuTimer = null;
-function toggleMenu(){var open=mmenu.classList.toggle('open');burger.classList.toggle('x',open);burger.setAttribute('aria-expanded',open?'true':'false');if(open){clearTimeout(menuTimer);document.body.classList.add('menu-open');document.body.style.overflow='hidden';mmenu.setAttribute('aria-hidden','false');}else{closeMenu();}}
-function closeMenu(){mmenu.classList.remove('open');burger.classList.remove('x');burger.setAttribute('aria-expanded','false');mmenu.setAttribute('aria-hidden','true');clearTimeout(menuTimer);menuTimer=setTimeout(function(){document.body.classList.remove('menu-open');document.body.style.overflow='';},560);}
+function setPageInert(on){['main','footer'].forEach(function(id){var el=document.getElementById(id);if(el)el.toggleAttribute('inert',on);});}
+function toggleMenu(){var open=mmenu.classList.toggle('open');burger.classList.toggle('x',open);burger.setAttribute('aria-expanded',open?'true':'false');if(open){clearTimeout(menuTimer);document.body.classList.add('menu-open');document.body.style.overflow='hidden';mmenu.setAttribute('aria-hidden','false');setPageInert(true);var first=mmenu.querySelector('a');if(first)first.focus();}else{closeMenu();}}
+function closeMenu(){var inside=mmenu.contains(document.activeElement);mmenu.classList.remove('open');burger.classList.remove('x');burger.setAttribute('aria-expanded','false');mmenu.setAttribute('aria-hidden','true');setPageInert(false);if(inside)burger.focus();clearTimeout(menuTimer);menuTimer=setTimeout(function(){document.body.classList.remove('menu-open');document.body.style.overflow='';},560);}
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mmenu.classList.contains('open'))toggleMenu();});
 window.addEventListener('scroll',function(){document.body.classList.toggle('past',window.scrollY>8);},{passive:true});
 </script>
