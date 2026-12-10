@@ -1,0 +1,20 @@
+# Canyon Global
+
+> Canyon Global is a global technology investor across buyouts, growth equity, and venture.
+
+Canyon Global acquires technology and tech-enabled businesses and transforms them with AI. The firm invests across buyouts, growth equity, and venture, and puts its network behind every company it backs.
+
+## Pages
+
+- [About](https://canyongm.com/about): Who the firm is and how it invests — Invest, Acquire and Transform, Build.
+- [Contact](https://canyongm.com/contact): General inquiries at info@canyongm.com; press and media at media@canyongm.com.
+- [Privacy Policy](https://canyongm.com/privacy)
+- [Disclaimer](https://canyongm.com/disclaimer)
+
+## Businesses
+
+- [Canyon Compute](https://compute.canyongm.com): Canyon Compute arranges GPU capacity, colocation and managed deployments for institutional buyers, sellers and owners.
+
+## Locations
+
+New York / Palo Alto / London
