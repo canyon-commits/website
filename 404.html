@@ -152,5 +152,30 @@ function closeMenu(){var inside=mmenu.contains(document.activeElement);mmenu.cla
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mmenu.classList.contains('open'))toggleMenu();});
 window.addEventListener('scroll',function(){document.body.classList.toggle('past',window.scrollY>8);},{passive:true});
 </script>
-</body>
+<style data-canyon="white-theme">
+body{background:#fff;color:#000}
+::selection{background:#000;color:#fff}
+:focus-visible{outline-color:#000}
+body.past header{background:#fff}
+header::after{background:rgba(0,0,0,.12)}
+#burger i{background:#000}
+.index{background:#fff}
+.index__list a{border-bottom-color:rgba(0,0,0,.12);color:#595959}
+.index__list a:hover{color:#000}
+.nf-line{color:#595959}
+.m-btn{background:#000;color:#fff}
+.m-btn::before,.m-btn::after{background:#595959}
+#footer{background:#fff;color:#000}
+#footer .fline{background:rgba(0,0,0,.12)}
+.fcol-h{color:#000}
+#footer .footer__col li{color:#595959}
+#footer .footer__col a{color:#595959}
+#footer .footer__col a:hover{color:#000}
+#footer .footer__solo a{color:#000}
+#footer .footer__legal{color:#262626}
+#footer .footer__legal a{color:#595959}
+#footer .footer__legal a:hover{color:#000}
+.skip-link{background:#000;color:#fff}
+@media(min-width:768px){.logo img{height:16px}.footer-mark{height:16px}}
+</style></body>
 </html>
