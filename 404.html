@@ -85,14 +85,8 @@ h1{font-size:clamp(34px,4.6vw,64px);font-weight:400;line-height:1;letter-spacing
 #footer .footer__legal a:hover{color:#fff}
 .flegal-links{display:flex;gap:34px;list-style:none}
 </style>
-<style data-canyon="compute-placement">
-/* Compute is a standalone business: apart in the menu (below a gap, no group hairline above it) and out of the Firm footer block */
+<style data-canyon="menu-group-end">
 .index__list li.cg-group-end a{border-bottom:0}
-.index__list li.cg-solo{margin-top:40px}
-#footer .footer__solo{margin-top:24px}
-#footer .footer__solo a{font-size:15px;color:#fff;text-decoration:none}
-@media(min-width:768px){#footer .footer__solo a{font-size:18px}}
-#footer .footer__solo a:hover{color:#fff}
 </style>
 <style data-canyon="header-fix">header{transition:transform .55s cubic-bezier(.22,1,.36,1),background-color .12s ease}header::after{transition:opacity .12s ease}</style>
 <style data-canyon="a11y">.skip-link{position:absolute;left:var(--space-1);top:0;z-index:10002;transform:translateY(-120%);background:#fff;color:#000;padding:12px 16px;font-size:15px;font-weight:500;text-decoration:none}.skip-link:focus{transform:none}</style>
@@ -110,7 +104,6 @@ h1{font-size:clamp(34px,4.6vw,64px);font-weight:400;line-height:1;letter-spacing
   <ol class="index__list">
     <li><a href="/about"><span class="m-text-3">About</span></a></li>
     <li class="cg-group-end"><a href="/contact"><span class="m-text-3">Contact</span></a></li>
-    <li class="cg-solo"><a href="https://compute.canyongm.com"><span class="m-text-3">Canyon Compute</span></a></li>
   </ol>
 </div>
 <main id="main">
@@ -140,7 +133,6 @@ h1{font-size:clamp(34px,4.6vw,64px);font-weight:400;line-height:1;letter-spacing
       </ul>
     </div>
   </div>
-  <div class="footer__solo"><a href="https://compute.canyongm.com">Canyon Compute</a></div>
   <div class="footer__legal"><p>© 2026 Canyon Global. All rights reserved.</p><ul class="flegal-links"><li><a href="/disclaimer">Disclaimer</a></li><li><a href="/privacy">Privacy policy</a></li></ul></div>
 </footer>
 <script>
@@ -152,9 +144,7 @@ function closeMenu(){var inside=mmenu.contains(document.activeElement);mmenu.cla
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mmenu.classList.contains('open'))toggleMenu();});
 window.addEventListener('scroll',function(){document.body.classList.toggle('past',window.scrollY>8);},{passive:true});
 </script>
-<style data-canyon="solo-weight">
-#footer .footer__solo a{font-weight:500}
-</style><style data-canyon="logo-mobile">
+<style data-canyon="logo-mobile">
 @media(max-width:767px){.logo svg,.logo img{height:11.5px}.footer-mark{height:11.5px}}
 @media(max-width:359px){.logo svg,.logo img{height:10px}.footer-mark{height:10px}}
 </style><style data-canyon="logo-size">

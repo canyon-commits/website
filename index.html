@@ -2,7 +2,7 @@
 <!--
   PREVIEW ONLY — not deployed.
   Pages build: separate switchable views (Home / About / Contact / Privacy / Disclaimer);
-  menu carries About and Contact, plus Canyon Compute linking to the Compute subdomain; fonts inlined.
+  menu carries About and Contact; fonts inlined.
   Adapted to Canyon Global copy from canyongm.com: black background, his line and font colours,
   no menu numbers, no chapter indicator, no fluff labels, his two-line hamburger.
   Wordmarks are inlined copies of /canyon-global-archivo.svg (Archivo Expanded SemiBold) from canyongm.com.
@@ -424,19 +424,13 @@ header::after{left:var(--space-1);right:var(--space-1)}
 }
 </style>
 <style data-canyon="menu-1col">
-/* Desktop menu: one column, like mobile — About / Compute / Contact stacked full-width; hairlines between links only (list border-top is 0 and the last link has no border-bottom) */
+/* Desktop menu: one column, like mobile — About / Contact stacked full-width; hairlines between links only (list border-top is 0 and the last link has no border-bottom) */
 @media(min-width:901px){
 .index__list{grid-template-columns:minmax(0,1fr)}
 }
 </style>
-<style data-canyon="compute-placement">
-/* Compute is a standalone business: apart in the menu (below a gap, no group hairline above it) and out of the Firm footer block */
+<style data-canyon="menu-group-end">
 .index__list li.cg-group-end a{border-bottom:0}
-.index__list li.cg-solo{margin-top:40px}
-#footer .footer__solo{margin-top:24px}
-#footer .footer__solo a{font-size:15px;color:#fff;text-decoration:none}
-@media(min-width:768px){#footer .footer__solo a{font-size:18px}}
-#footer .footer__solo a:hover{color:#fff}
 </style>
 <style data-canyon="header-fix">header{transition:transform .55s cubic-bezier(.22,1,.36,1),background-color .12s ease}header::after{transition:opacity .12s ease}</style>
 <style data-canyon="a11y">
@@ -459,7 +453,6 @@ header::after{left:var(--space-1);right:var(--space-1)}
   <ol class="index__list">
     <li><a href="/about" data-route="about"><span class="m-text-3">About</span></a></li>
     <li class="cg-group-end"><a href="/contact" data-route="contact"><span class="m-text-3">Contact</span></a></li>
-    <li class="cg-solo"><a href="https://compute.canyongm.com"><span class="m-text-3">Canyon Compute</span></a></li>
   </ol>
 </div>
 
@@ -474,7 +467,6 @@ header::after{left:var(--space-1);right:var(--space-1)}
         <p class="m-text-5 opening__lead">Across buyouts, growth equity, and venture.</p>
         <div class="opening__actions">
           <a class="m-btn" href="/about" data-route="about"><span class="m-btn__label">Learn More</span></a>
-          <p class="desk-direct"><a class="quiet-link" href="https://compute.canyongm.com">Or visit Canyon Compute</a></p>
         </div>
       </div>
     </div>
@@ -598,7 +590,6 @@ header::after{left:var(--space-1);right:var(--space-1)}
       </ul>
     </div>
   </div>
-  <div class="footer__solo"><a href="https://compute.canyongm.com">Canyon Compute</a></div>
   <div class="footer__legal"><p>© 2026 Canyon Global. All rights reserved.</p><ul class="flegal-links"><li><a href="/disclaimer" data-route="disclaimer">Disclaimer</a></li><li><a href="/privacy" data-route="privacy">Privacy policy</a></li></ul></div>
 </footer>
 
@@ -802,8 +793,6 @@ document.querySelectorAll('.acc-head').forEach(function(hd){function setOpen(s,o
 #about .acc-head{padding:30px 0 10px}
 </style><style data-canyon="logo-size">
 @media(min-width:768px){header .logo svg{height:16px}.footer-mark{height:16px}}
-</style><style data-canyon="solo-weight">
-#footer .footer__solo a{font-weight:500}
 </style><style data-canyon="logo-mobile">
 @media(max-width:767px){header .logo svg,.logo img{height:11.5px}.footer-mark{height:11.5px}}
 @media(max-width:359px){header .logo svg,.logo img{height:10px}.footer-mark{height:10px}}

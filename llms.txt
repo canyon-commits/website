@@ -11,10 +11,6 @@ Canyon Global acquires technology and tech-enabled businesses and transforms the
 - [Privacy Policy](https://canyongm.com/privacy)
 - [Disclaimer](https://canyongm.com/disclaimer)
 
-## Businesses
-
-- [Canyon Compute](https://compute.canyongm.com): Canyon Compute arranges GPU capacity, colocation and managed deployments for institutional buyers, sellers and owners.
-
 ## Locations
 
 New York / Palo Alto / London
