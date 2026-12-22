@@ -18,7 +18,7 @@ const PAGES = {
   },
   '/contact': {
     title: 'Contact | Canyon Global',
-    description: 'Contact Canyon Global. General inquiries at info@canyongm.com; press and media inquiries at media@canyongm.com.'
+    description: 'Contact Canyon Global. General inquiries at info@canyongm.com; press and media inquiries at pr@canyongm.com.'
   },
   '/privacy': {
     title: 'Privacy policy | Canyon Global',
